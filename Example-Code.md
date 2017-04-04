@@ -1,13 +1,5 @@
-_Demo Software Development Kit (SDK) w/ an Arduino Microcontroller_
-
-Testing this with an Arduino Uno and the serial passthrough code [https://learn.sparkfun.com/tutorials/xbee-shield-hookup-guide#example-communication-test](https://learn.sparkfun.com/tutorials/xbee-shield-hookup-guide#example-communication-test), I was able to connect to the SDK demo software. This might be another alternative if you not have a 3.3V FTDI to connect to your fingerprint scanner. You just need to make sure that have the correct logic level translation, are selecting a COM port that is lower than COM10 (the lower COM number, the better; COM3 is the lowest that you can use), and selecting a baud rate of 9600 in the SDK demo software. 
-
-_Using the FPS_GT511C3 Library_ 
-
-If you were using a microcontroller with the fingerprint scanner, you would need to write code based off of the demo software and the protocol commands. Luckily, there was someone in the community that wrote some example code to blink the blue LED, enroll, and identify the fingerprint that was saved in a template. The library is limited in the functionality compared to the SDK demo software but is sufficient enough for basic use. It is posted in a GitHub Repository [https://github.com/sparkfun/Fingerprint_Scanner-TTL](https://github.com/sparkfun/Fingerprint_Scanner-TTL) . This code works with the GT511C3 and GT511C1R. This code is incomplete and would require more code to utilize all the features of the fingerprint scanner like in the SDK.
-Here are the connections that you would need to make using a bi-directional logic level converter [https://www.sparkfun.com/products/12009](https://www.sparkfun.com/products/12009):
-
 -------------------- HARDWARE HOOKUP with 5V Arduino --------------------
+
 1.) Dedicated Bi-Directional Logic Level Converter (LLC)
 
 It is recommended to use a dedicated bi-direcitonal LLC [ [https://www.sparkfun.com/products/12009](https://www.sparkfun.com/products/12009) ] for a reliable connection if you are using a 5V Arduino microcontroller:
@@ -30,6 +22,14 @@ Otherwise, you could use 3x 10kOhm resistors [ [https://www.sparkfun.com/product
                                 <->    Vin (3.3V~6V)   (Pin 4) <->                 <->        5V
     			    
 Note: You can add the two 10kOhm resistors in series for 20kOhms. =)
+
+_Demo Software Development Kit (SDK) w/ an Arduino Microcontroller_
+
+Testing this with an Arduino Uno and the serial passthrough code [https://learn.sparkfun.com/tutorials/xbee-shield-hookup-guide#example-communication-test](https://learn.sparkfun.com/tutorials/xbee-shield-hookup-guide#example-communication-test), I was able to connect to the SDK demo software. This might be another alternative if you not have a 3.3V FTDI to connect to your fingerprint scanner. You just need to make sure that have the correct logic level translation, are selecting a COM port that is lower than COM10 (the lower COM number, the better; COM3 is the lowest that you can use), and selecting a baud rate of 9600 in the SDK demo software. 
+
+_Using the FPS_GT511C3 Library_ 
+
+If you were using a microcontroller with the fingerprint scanner, you would need to write code based off of the demo software and the protocol commands. Luckily, there was someone in the community that wrote some example code to blink the blue LED, enroll, and identify the fingerprint that was saved in a template. The library is limited in the functionality compared to the SDK demo software but is sufficient enough for basic use. It is posted in a GitHub Repository [https://github.com/sparkfun/Fingerprint_Scanner-TTL](https://github.com/sparkfun/Fingerprint_Scanner-TTL) . This code works with the GT511C3 and GT511C1R. This code is incomplete and would require more code to utilize all the features of the fingerprint scanner like in the SDK. Here are the connections that you would need to make using a bi-directional logic level converter [https://www.sparkfun.com/products/12009](https://www.sparkfun.com/products/12009).
     
 _Software Serial with the Arduino Mega 2560_
 
