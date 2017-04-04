@@ -13,10 +13,9 @@ After checking the connections of the scanner in the datasheet, I soldered conne
 
 Note: If you were using the JST-SH cable, you would be wiring the black wire to pin 1 (next to the notch indicating the polarity on the fingerprint scanner to the Rx pin of your FTDI. For an example of the modified cable assembly, I suggest checking out the images from our Google drive:
 
-![GT-511C3 pinouts.jpg](https://lh3.googleusercontent.com/xJqUtMbGeIfAjdGaDC2V0yYDJ_WmQYxXFun0_UwVOadxht8EvZ1vH7lPzy3w0MJLMh5ZJ52OGsQNrHA=w1360-h637-rw)
-![FPS Connection.jpg](https://lh4.googleusercontent.com/_yZAInXYZ2_JLwd6gPWYvBLSDck7uASO3zhU4btIl100B_FtKfJR679NtIA4_j66ALPu1XtIcb_sAqA=w1360-h637-rw)
+![FPS_Pinouts.jpg](https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/FPS_Pinouts.jpg)
 
-[https://drive.google.com/open?id=0B0jwgLkjMWzDfnktUkt5ekQxQi1TcXk3QnhMN2J0Q3VXT2Y4NXRZdG9wa05EemZjY0dCazg](https://drive.google.com/open?id=0B0jwgLkjMWzDfnktUkt5ekQxQi1TcXk3QnhMN2J0Q3VXT2Y4NXRZdG9wa05EemZjY0dCazg)
+![FPS_Hookup.jpg](https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/FPS_Hookup.jpg)
 
 _Demo Software Development Kit (SDK) w/ a FTDI_
 
