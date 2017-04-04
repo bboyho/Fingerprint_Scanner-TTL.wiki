@@ -2,7 +2,7 @@
 
 1.) Dedicated Bi-Directional Logic Level Converter (LLC)
 
-It is recommended to use a dedicated bi-direcitonal LLC [ [https://www.sparkfun.com/products/12009](https://www.sparkfun.com/products/12009) ] for a reliable connection if you are using a 5V Arduino microcontroller:
+It is recommended to use a dedicated bi-directional LLC [ [https://www.sparkfun.com/products/12009](https://www.sparkfun.com/products/12009) ] for a reliable connection if you are using a 5V Arduino microcontroller:
 
        Fingerprint Scanner (Pin #) <-> Logic Level Converter <-> 5V Arduino w/ Atmega328P
          UART_TX (3.3V TTL)(Pin 1) <->     LV4 <-> HV4       <->  RX (pin 4)
