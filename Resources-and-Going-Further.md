@@ -1,4 +1,4 @@
-   **Additional Arduino Project Examples**
+   **Additional Arduino Tutorials and Project Examples**
 
 Below are other tutorials and project examples using an Arduino:
 
