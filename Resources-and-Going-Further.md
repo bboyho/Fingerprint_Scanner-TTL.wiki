@@ -2,11 +2,11 @@
 
 Below are other tutorials and project examples using an Arduino:
 
-[http://www.instructables.com/id/DIY-Fingerprint-Scanning-Garage-Door-Opener/](http://www.instructables.com/id/DIY-Fingerprint-Scanning-Garage-Door-Opener/)
+* [http://www.instructables.com/id/DIY-Fingerprint-Scanning-Garage-Door-Opener/](http://www.instructables.com/id/DIY-Fingerprint-Scanning-Garage-Door-Opener/)
 
-[http://startingelectronics.org/articles/GT-511C3-fingerprint-scanner-hardware/](http://startingelectronics.org/articles/GT-511C3-fingerprint-scanner-hardware/)
+* [http://startingelectronics.org/articles/GT-511C3-fingerprint-scanner-hardware/](http://startingelectronics.org/articles/GT-511C3-fingerprint-scanner-hardware/)
 
-[http://www.homautomation.org/2014/10/11/playing-with-finger-print-scanner-fps-on-arduino/](http://www.homautomation.org/2014/10/11/playing-with-finger-print-scanner-fps-on-arduino/)
+* [http://www.homautomation.org/2014/10/11/playing-with-finger-print-scanner-fps-on-arduino/](http://www.homautomation.org/2014/10/11/playing-with-finger-print-scanner-fps-on-arduino/)
 
 **Raspberry Pi Example Code**
 
