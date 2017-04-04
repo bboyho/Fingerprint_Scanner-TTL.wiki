@@ -7,13 +7,30 @@ _Using the FPS_GT511C3 Library_
 If you were using a microcontroller with the fingerprint scanner, you would need to write code based off of the demo software and the protocol commands. Luckily, there was someone in the community that wrote some example code to blink the blue LED, enroll, and identify the fingerprint that was saved in a template. The library is limited in the functionality compared to the SDK demo software but is sufficient enough for basic use. It is posted in a GitHub Repository [https://github.com/sparkfun/Fingerprint_Scanner-TTL](https://github.com/sparkfun/Fingerprint_Scanner-TTL) . This code works with the GT511C3 and GT511C1R. This code is incomplete and would require more code to utilize all the features of the fingerprint scanner like in the SDK.
 Here are the connections that you would need to make using a bi-directional logic level converter [https://www.sparkfun.com/products/12009](https://www.sparkfun.com/products/12009):
 
-    Pin #    Fingerprint Scanner     <-> Logic Level Converter <-> Arduino Uno
-    1          UART_TX (3.3V TTL)    <->      LV4 <-> HV4            <->  RX (pin 4)
-    2          UART_RX (3.3V TTL)    <->       LV1 <-> HV1           <->  TX (pin 5)
-    3          GND                    <->       GND <-> GND         <->     GND
-    4          Vin (3.3V~6V)         <->           HV                <->      5V
-                                                  LV                    <->     3.3V
-
+-------------------- HARDWARE HOOKUP with 5V Arduino --------------------
+    1.) Dedicated Bi-Directional Logic Level Converter (LLC)
+    It is recommended to use a dedicated bi-direcitonal LLC
+    [ https://www.sparkfun.com/products/12009 ] for a reliable connection if you
+    are using a 5V Arduino microcontroller:
+       Fingerprint Scanner (Pin #) <-> Logic Level Converter <-> 5V Arduino w/ Atmega328P
+         UART_TX (3.3V TTL)(Pin 1) <->     LV4 <-> HV4       <->  RX (pin 4)
+         UART_RX (3.3V TTL)(Pin 2) <->     LV1 <-> HV1       <->  TX (pin 5)
+               GND         (Pin 3) <->     GND <-> GND       <->     GND
+          Vin (3.3V~6V)    (Pin 4) <->        HV             <->      5V
+                                              LV             <->     3.3V
+    2.) Voltage Division w/ 3x 10kOhm Resistors
+    Otherwise, you could use 3x 10kOhm resistors [ https://www.sparkfun.com/products/11508 ]
+    to divide the voltage from a 5V Arduino down to 3.3V FPS similar to the
+    "Uni-Directional" application circuit on our old logic level converter
+    [ https://cdn.sparkfun.com/assets/b/0/e/1/0/522637c6757b7f2b228b4568.png ]:
+        Voltage Divider         <-> Fingerprint Scanner(Pin #) <-> Voltage Divider <-> 5V Arduino w/ Atmega328P
+                                <-> UART_TX (3.3V TTL) (Pin 1) <->                 <->       RX (pin 4)
+      GND <-> 10kOhm <-> 10kOhm <-> UART_RX (3.3V TTL) (Pin 2) <->      10kOhm     <->       TX (pin 5)
+              GND               <->        GND         (Pin 3) <->       GND       <->        GND
+                                <->    Vin (3.3V~6V)   (Pin 4) <->                 <->        5V
+    			    
+    Note: You can add the two 10kOhm resistors in series for 20kOhms. =)
+    
 _Software Serial with the Arduino Mega 2560_
 
 The demo code was designed for the Atmega328P on the Arduino Uno. If you were using it with an Arduino Mega2560, you would need to re-configure the software serial pin definitions. The reason why is because not all the pins on the Arduino Mega can support change interrupts for a serial Rx pin as stated in the limitations => [https://www.arduino.cc/en/Reference/SoftwareSerial](https://www.arduino.cc/en/Reference/SoftwareSerial). Just change this section of code on line 18:
