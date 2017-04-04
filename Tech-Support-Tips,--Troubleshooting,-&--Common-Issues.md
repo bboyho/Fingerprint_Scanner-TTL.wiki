@@ -22,6 +22,6 @@ Unfortunately, the Arduino example code does not work with the Arduino Due. You 
 
 The dimensions do not seem to be listed in the datasheet for the GT-511C3. The size should be the same as the GT-5111R model => [ pg 37 - [https://cdn.sparkfun.com/datasheets/Sensors/Biometric/GT-511C1R_datasheet_V2-2016-10-25.pdf](https://cdn.sparkfun.com/datasheets/Sensors/Biometric/GT-511C1R_datasheet_V2-2016-10-25.pdf) ]. 
 
-3D Model
+**3D Model**
 
 There is a 3D model in SparkFun's GitHub repository located here for the fingerprint scanner => [https://github.com/sparkfun/3D_Models/tree/master/products/11792](https://github.com/sparkfun/3D_Models/tree/master/products/11792)
