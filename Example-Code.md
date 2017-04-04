@@ -1,4 +1,4 @@
--------------------- HARDWARE HOOKUP with 5V Arduino --------------------
+**Serial UART Connection with 5V Arduino**
 
 1.) Dedicated Bi-Directional Logic Level Converter (LLC)
 
