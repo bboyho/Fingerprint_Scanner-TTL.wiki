@@ -7,3 +7,4 @@ Depending on your connection, you may need to know before working with one of th
 * [Logic Levels]( https://learn.sparkfun.com/tutorials/logic-levels)
 * [Serial Communication](https://learn.sparkfun.com/tutorials/serial-communication)
 * [Through Hole Soldering](https://learn.sparkfun.com/tutorials/how-to-solder-through-hole-soldering)
+* [Installing an Arduino Library](https://learn.sparkfun.com/tutorials/installing-an-arduino-library)
