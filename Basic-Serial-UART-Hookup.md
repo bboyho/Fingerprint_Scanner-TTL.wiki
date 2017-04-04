@@ -4,6 +4,8 @@ The fingerprint scanner requires a serial UART connection and power. The datashe
 
 ![FPS_Pinouts.jpg](https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/FPS_Pinouts.jpg)
 
+To connect the fingerprint scanner to your computer, I recommend connecting the JST SH cable to a USB-to-serial converter. I recommend using a 3.3V FTDI  [ [https://www.sparkfun.com/products/9873](https://www.sparkfun.com/products/9873) ] as the USB-to-serial converter and a mini-B USB cable [ [https://www.sparkfun.com/products/11301](https://www.sparkfun.com/products/11301) ]. You would need to make the following connections:
+
     Fingerprint Scanner (Pin #) <-> FTDI 3.3V
      UART_TX (3.3V TTL) (Pin 1) <->   RX
      UART_RX (3.3V TTL) (Pin 2) <->   TX
@@ -11,9 +13,9 @@ The fingerprint scanner requires a serial UART connection and power. The datashe
        Vin (3.3V~6V)    (Pin 4) <->   3.3V
 
 For a secure connection, I recommend soldering the ends of the wire to some header pins
-like the straight breakaway male header pins [ [https://www.sparkfun.com/products/116](https://www.sparkfun.com/products/116)] ] so that the connection is not loose when inserting it into a standard female header sockets of an FTDI or the RedBoard/Arduino Uno. The wire is small compared to the female header socket. A small bump can mess the connection between the fingerprint scanner and your device. This will provide easy access to the small 4-pin JST-SH connector that is on the fingerprint scanner.
+like the straight breakaway male header pins [ [https://www.sparkfun.com/products/116](https://www.sparkfun.com/products/116) ] so that the connection is not loose when inserting it into a standard female header sockets of an FTDI or the RedBoard/Arduino Uno. The wire is small compared to the female header socket. A small bump can mess the connection between the fingerprint scanner and your device. This will provide easy access to the small 4-pin JST-SH connector that is on the fingerprint scanner.
 
-After checking the connections of the scanner in the datasheet, I soldered connections from the JST-SH connector labeled J2 from the scanner to the header pins. I used some heat shrink in order to use it with the FTDI to reinforce the solder joint. As a note, make sure to remove the JST-SH SMD connector that is on the 4-wire jumper wire assembly. This is the same connector that is on the fingerprint scanner. You should be able to remove the connector easily with your hands without cutting any of the assembly off. The connections for the adapter are based on the footprint of the 3.3V FTDI basic breakout [ [https://www.sparkfun.com/products/9873](https://www.sparkfun.com/products/9873) ] w/ a mini-B USB cable [ [https://www.sparkfun.com/products/11301](https://www.sparkfun.com/products/11301) ].
+After checking the connections of the scanner in the datasheet, I soldered connections from the JST-SH connector labeled J2 from the scanner to the header pins. I used some heat shrink in order to use it with the FTDI to reinforce the solder joint. As a note, make sure to remove the JST-SH SMD connector that is on the 4-wire jumper wire assembly. This is the same connector that is on the fingerprint scanner. You should be able to remove the connector easily with your hands without cutting any of the assembly off. The connections for the adapter are based on the footprint of the 3.3V FTDI basic breakout.
 
 Note: If you were using the JST-SH cable, you would be wiring the black wire to pin 1 (next to the notch indicating the polarity on the fingerprint scanner to the Rx pin of your FTDI. For an example of the modified cable assembly, look below:
 
