@@ -13,6 +13,8 @@ After checking the connections of the scanner in the datasheet, I soldered conne
 
 Note: If you were using the JST-SH cable, you would be wiring the black wire to pin 1 (next to the notch indicating the polarity on the fingerprint scanner to the Rx pin of your FTDI, For an example of the modified cable assembly, I suggest checking out the images from our Google drive:
 
+![https://drive.google.com/open?id=0B0jwgLkjMWzDdjcxTTZoY2diXzg](https://drive.google.com/open?id=0B0jwgLkjMWzDdjcxTTZoY2diXzg)
+
 [https://drive.google.com/open?id=0B0jwgLkjMWzDfnktUkt5ekQxQi1TcXk3QnhMN2J0Q3VXT2Y4NXRZdG9wa05EemZjY0dCazg](https://drive.google.com/open?id=0B0jwgLkjMWzDfnktUkt5ekQxQi1TcXk3QnhMN2J0Q3VXT2Y4NXRZdG9wa05EemZjY0dCazg)
 
 _Demo Software Development Kit (SDK) w/ a FTDI_
