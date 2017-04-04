@@ -13,7 +13,7 @@ After checking the connections of the scanner in the datasheet, I soldered conne
 
 Note: If you were using the JST-SH cable, you would be wiring the black wire to pin 1 (next to the notch indicating the polarity on the fingerprint scanner to the Rx pin of your FTDI, For an example of the modified cable assembly, I suggest checking out the images from our Google drive:
 
-![GT-511C3 pinouts.jpg](https://drive.google.com/open?id=0B0jwgLkjMWzDdjcxTTZoY2diXzg)
+![GT-511C3 pinouts.jpg](https://lh3.googleusercontent.com/xJqUtMbGeIfAjdGaDC2V0yYDJ_WmQYxXFun0_UwVOadxht8EvZ1vH7lPzy3w0MJLMh5ZJ52OGsQNrHA=w1360-h637-rw)
 
 [https://drive.google.com/open?id=0B0jwgLkjMWzDfnktUkt5ekQxQi1TcXk3QnhMN2J0Q3VXT2Y4NXRZdG9wa05EemZjY0dCazg](https://drive.google.com/open?id=0B0jwgLkjMWzDfnktUkt5ekQxQi1TcXk3QnhMN2J0Q3VXT2Y4NXRZdG9wa05EemZjY0dCazg)
 
