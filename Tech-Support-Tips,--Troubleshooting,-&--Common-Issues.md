@@ -14,7 +14,7 @@ Try placing your finger exactly the same for all three enrollments and ensure th
 
 Also, make sure that there are no loose connections. The last thing to check is the connection between your scanner and Arduino. Each of the fingerprint scanners use the same command protocols so the Arduino example code in the Instructables tutorial can be used for any of the scanners.
 
-**3.) Arduino Due?**
+*3.) Arduino Due?*
 
 Unfortunately, the Arduino example code does not work with the Arduino Due. You would need to modify the code and use it with the hardware serial UARTs because the Arduino Due does not support software serial. This might explain why there are compilation errors with the example code using the Arduino Due board definition [http://forum.arduino.cc/index.php?topic=142902.0](http://forum.arduino.cc/index.php?topic=142902.0) .
 
