@@ -1,6 +1,7 @@
 Welcome to the Fingerprint_Scanner-TTL wiki!
 
 **Suggested Reading**
+
 Depending on your connection, you may need to know before working with one of these boards:
 
 * [Logic Levels]( https://learn.sparkfun.com/tutorials/logic-levels)
