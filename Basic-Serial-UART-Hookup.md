@@ -5,15 +5,15 @@ For a secure connection, I recommend soldering the ends of the wire to some head
 
 After checking the connections of the scanner in the datasheet, I soldered connections from the JST-SH connector labeled J2 from the scanner to the header pins. I used some heat shrink in order to use it with the FTDI to reinforce the solder joint. As a note, make sure to remove the JST-SH SMD connector that is on the 4-wire jumper wire assembly. This is the same connector that is on the fingerprint scanner. You should be able to remove the connector easily with your hands without cutting any of the assembly off. The connections with the header pins are based on the footprint of the 3.3V FTDI basic breakout [https://www.sparkfun.com/products/9873](https://www.sparkfun.com/products/9873) w/ a mini-B cable [https://www.sparkfun.com/products/11301](https://www.sparkfun.com/products/11301) :
 
+![FPS_Pinouts.jpg](https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/FPS_Pinouts.jpg)
+
     Pin #    Fingerprint Scanner    <-> FTDI 3.3V
     1          UART_TX (3.3V TTL)   <->   RX
     2          UART_RX (3.3V TTL)   <->   TX
     3          GND                  <->   GND
     4          Vin (3.3V~6V)        <->   3.3V
 
-Note: If you were using the JST-SH cable, you would be wiring the black wire to pin 1 (next to the notch indicating the polarity on the fingerprint scanner to the Rx pin of your FTDI. For an example of the modified cable assembly, I suggest checking out the images from our Google drive:
-
-![FPS_Pinouts.jpg](https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/FPS_Pinouts.jpg)
+Note: If you were using the JST-SH cable, you would be wiring the black wire to pin 1 (next to the notch indicating the polarity on the fingerprint scanner to the Rx pin of your FTDI. For an example of the modified cable assembly, look below:
 
 ![FPS_Hookup.jpg](https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/FPS_Hookup.jpg)
 
