@@ -24,6 +24,8 @@ Note: If you were using the JST-SH cable, you would be wiring the black wire to 
 
 # Demo Software Development Kit (SDK) w/ a FTDI
 
+### Opening and Connecting to the SDK Demo Software
+
 For basic operation with the demo software, I recommend checking out the demo software that is linked in the documents section of the product page. Each demo software is unique to that version of the fingerprint scanner and it might not work with the other versions. After connecting the fingerprint scanner to the FTDI, I was able to utilize all of the features as stated in the datasheet. These features in the demo software are based on the protocol commands.
 
 To use the demo SDK on a computer, just
@@ -32,4 +34,8 @@ To use the demo SDK on a computer, just
 2. Select the COM port that the FTDI enumerated COM number in the serial port number's drop down menu
 3. Click on the _Open_ button.
 
-The available COM ports range from COM3 to COM10. If your USB-to-serial converter enumerates to a number higher than that, you would need to go to your computer's device manager to force it to a lower COM port number. To enroll a fingerprint to the module, you would need to enroll your finger three times for the ID before the scanner can save it as a template. The template will have a number associated with the fingerprint scanner and it will be saved in its local database.
+The available COM ports range from COM3 to COM10. If your USB-to-serial converter enumerates to a number higher than that, you would need to go to your computer's device manager to force it to a lower COM port number.
+
+### Enrolling
+
+To enroll a fingerprint to the module, you would need to enroll your finger three times for the ID before the scanner can save it as a template. The template will have a number associated with the fingerprint scanner and it will be saved in its local database.
