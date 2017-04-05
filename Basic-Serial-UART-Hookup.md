@@ -4,7 +4,13 @@ The fingerprint scanner requires a serial UART connection and power. Below is th
 
 <div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/FPS_Pinouts.jpg" title="FPS Pinouts"></div> 
 
-To connect the fingerprint scanner to your computer, it is recommended to connect the JST SH cable [ [https://www.sparkfun.com/products/10361](https://www.sparkfun.com/products/10361) ] to a USB-to-serial converter. You will need a USB-to-serial converter [3.3V FTDI - [https://www.sparkfun.com/products/9873](https://www.sparkfun.com/products/9873) ] and a mini-B USB cable [ [https://www.sparkfun.com/products/11301](https://www.sparkfun.com/products/11301) ]. Below are the following connections you would need to make JST-SH connector labeled as J2:
+To connect the fingerprint scanner to your computer, it is recommended to connect the JST SH cable to a USB-to-serial converter. Here are the minimum parts you would need to get started:
+
+- [JST SH Jumper 6 Wire Assembly - 8"](https://www.sparkfun.com/products/10361)
+- [3.3V FTDI Basic Breakout](https://www.sparkfun.com/products/9873)
+- [Mini-B USB cable](https://www.sparkfun.com/products/11301)
+
+Below are the following connections you would need to make JST-SH connector labeled as J2:
 
     Fingerprint Scanner (Pin #) <-> FTDI 3.3V
      UART_TX (3.3V TTL) (Pin 1) <->   RX
