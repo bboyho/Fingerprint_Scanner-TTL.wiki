@@ -20,7 +20,7 @@ One method is to use some header pins [like the straight breakaway male header p
 
 Note: If you were using the JST-SH cable, you would be wiring the black wire to pin 1 (next to the notch indicating the polarity on the fingerprint scanner to the Rx pin of your FTDI. For an example of the modified cable assembly, look below:
 
-<div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/FPS_Hookup.jpg" title="FPS Pinout w/ Custom Adapter for FTDI"></dev>
+<div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/FPS_Hookup.jpg" title="FPS Pinout w/ Custom Adapter for FTDI"></div>
 
 _Demo Software Development Kit (SDK) w/ a FTDI_
 
