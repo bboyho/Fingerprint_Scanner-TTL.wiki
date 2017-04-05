@@ -41,4 +41,4 @@ and uncomment out the line here:
 
     SoftwareSerial fps(10, 11); // (Arduino SS_RX = pin 10, Arduino SS_TX = pin 11)
 
-_Note: The FPS_GT511C3 library might not work for all microcontrollers using the Arduino IDE. As you move away from the Atmega328P family, you may need to modify the code or port the library over to get it working. It would be easier and faster to just have a RedBoard handle the FPS code. If a fingerprint is valid or invalid, you could just write additional code to have the Atmega328P send serial data to the other microcontroller.)_
+_Warning: The FPS_GT511C3 library might not work for all microcontrollers using the Arduino IDE. As you move away from the Atmega328P family, you may need to modify the code or port the library over to get it working. It would be easier and faster to just have a RedBoard handle the FPS code. If a fingerprint is valid or invalid, you could just write additional code to have the Atmega328P send serial data to the other microcontroller.)_
