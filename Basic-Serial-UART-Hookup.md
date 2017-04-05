@@ -28,7 +28,7 @@ Note: If you were using the JST-SH cable, you would be wiring the black wire to 
 
 For basic operation with the demo software, I recommend checking out the demo software that is linked in the documents section of the product page. Each demo software is unique to that version of the fingerprint scanner and it might not work with the other versions. After connecting the fingerprint scanner to the FTDI, I was able to utilize all of the features as stated in the datasheet. These features in the demo software are based on the protocol commands.
 
-To use the demo SDK on a computer, just
+To use the demo SDK on a computer, you just need to:
 
 1. Open the *SDK_DEMO.exe* executable
 2. Select the COM port that the FTDI enumerated COM number in the serial port number's drop down menu
