@@ -2,7 +2,7 @@
 
 The fingerprint scanner requires a serial UART connection and power. Below is the pinouts for the fingerprint scanner which was listed in the datasheet:
 
-![FPS_Pinouts.jpg](https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/FPS_Pinouts.jpg)
+<div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/FPS_Pinouts.jpg" title="FPS Pinouts"></div> 
 
 To connect the fingerprint scanner to your computer, it is recommended to connect the JST SH cable [ [https://www.sparkfun.com/products/10361](https://www.sparkfun.com/products/10361) ] to a USB-to-serial converter. You will need a USB-to-serial converter [3.3V FTDI - [https://www.sparkfun.com/products/9873](https://www.sparkfun.com/products/9873) ] and a mini-B USB cable [ [https://www.sparkfun.com/products/11301](https://www.sparkfun.com/products/11301) ]. Below are the following connections you would need to make JST-SH connector labeled as J2:
 
@@ -20,7 +20,7 @@ One method is to use some header pins [like the straight breakaway male header p
 
 Note: If you were using the JST-SH cable, you would be wiring the black wire to pin 1 (next to the notch indicating the polarity on the fingerprint scanner to the Rx pin of your FTDI. For an example of the modified cable assembly, look below:
 
-![FPS_Hookup.jpg](https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/FPS_Hookup.jpg)
+<div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/FPS_Hookup.jpg" title="FPS Pinout w/ Custom Adapter for FTDI"></dev>
 
 _Demo Software Development Kit (SDK) w/ a FTDI_
 
