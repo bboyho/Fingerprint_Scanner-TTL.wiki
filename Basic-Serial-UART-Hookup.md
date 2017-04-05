@@ -1,4 +1,4 @@
-**Basic Serial UART Connection w/ 4 Wire JST SH Cable**
+# Basic Serial UART Connection w/ 4 Wire JST SH Cable
 
 The fingerprint scanner requires a serial UART connection and power. Below is the pinouts for the fingerprint scanner which was listed in the datasheet:
 
@@ -12,7 +12,7 @@ To connect the fingerprint scanner to your computer, it is recommended to connec
             GND         (Pin 3) <->   GND
        Vin (3.3V~6V)    (Pin 4) <->   3.3V
 
-**Custom Adapter for FTDI**
+# Custom Adapter for FTDI
 
 For a secure connection, it is highly recommended that you make a custom adapter by soldering to the ends of the wire. This will ensure that the connection is not loose when inserting it into a standard female header sockets of an FTDI or the RedBoard/Arduino Uno. The cable wire is small compared to the female header socket. A small bump can mess the UART or power between the fingerprint scanner and converter. This may require you to reconnect the FPS to your computer or device. Making an adapter will also provide easy access to the small 4-pin JST-SH connector that is on the fingerprint scanner.
 
@@ -22,8 +22,7 @@ Note: If you were using the JST-SH cable, you would be wiring the black wire to 
 
 <div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/FPS_Hookup.jpg" title="FPS Pinout w/ Custom Adapter for FTDI"></div>
 
-
-**Demo Software Development Kit (SDK) w/ a FTDI**
+# Demo Software Development Kit (SDK) w/ a FTDI
 
 For basic operation with the demo software, I recommend checking out the demo software that is linked in the documents section of the product page. Each demo software is unique to that version of the fingerprint scanner and it might not work with the other versions. After connecting the fingerprint scanner to the FTDI, I was able to utilize all of the features as stated in the datasheet. These features in the demo software are based on the protocol commands.
 
