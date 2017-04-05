@@ -21,7 +21,7 @@ Otherwise, you could use 3x 10kOhm resistors [ [https://www.sparkfun.com/product
               GND               <->        GND         (Pin 3) <->       GND       <->        GND
                                 <->    Vin (3.3V~6V)   (Pin 4) <->                 <->        5V
     			    
-Note: You can add the two 10kOhm resistors in series for 20kOhms. =)
+_Note: You can add the two 10kOhm [resistors in series](https://learn.sparkfun.com/tutorials/resistors#series-and-parallel-resistors) for 20kOhms. =)_
 
 # Using Demo Software Development Kit (SDK) w/ an Arduino Microcontroller
 
