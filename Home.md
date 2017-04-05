@@ -1,6 +1,6 @@
 Welcome to the Fingerprint_Scanner-TTL wiki! Here you will find information about connecting to the fingerprint scanner and how to use it with Hawley's FPS_GT511C3 library.
 
-![Fingerprint Scanner - TTL](https://cdn.sparkfun.com//assets/parts/8/0/7/3/11792-04a.jpg)
+<div align="center"><img src="https://cdn.sparkfun.com//assets/parts/8/0/7/3/11792-04a.jpg" title="Fingerprint Scanner - TTL"></div>
 
 **Suggested Reading**
 
