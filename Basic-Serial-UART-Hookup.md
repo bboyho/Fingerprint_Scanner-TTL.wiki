@@ -41,14 +41,22 @@ For basic operation with the demo software, I recommend checking out the demo so
 
 To use the demo SDK on a computer, you just need to:
 
-1. Download the _demo SDK_ from the product page.
+1. Download the _SDK_DEMO.exe_ from the product page.
 2. Unzip the folder.
-3. Got to the directory that it was unzipped. It should look like ...\Fingerprint Scanner GT-511C1R_SDK_20140312\GT-511C1R_SDK_20140312\Program .
-4. Open the *SDK_DEMO.exe* executable
-5. Select the COM port that the FTDI enumerated COM number in the serial port number's drop down menu
+3. Go to the directory that it was unzipped, which should look similar to this _...\Fingerprint Scanner GT-511C1R_SDK_20140312\GT-511C1R_SDK_20140312\Program_ .
+4. Open the *SDK_DEMO.exe* executable. 
+5. Select the COM port that the FTDI enumerated COM number in the serial port number's drop down menu. _Note: available COM ports range from COM3 to COM10. If your USB-to-serial converter enumerates to a number higher than that, you would need to go to your computer's device manager to force it to a lower COM port number._
 6. Click on the _Open_ button.
 
-The available COM ports range from COM3 to COM10. If your USB-to-serial converter enumerates to a number higher than that, you would need to go to your computer's device manager to force it to a lower COM port number.
+The image below shows how the _SDK_DEMO.exe_ looks like before connecting:
+
+<div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/DirectoryOpenSDK.jpg" title="Directory and SDK_DEMO Open"></div>
+
+Once the demo SDK has been opened it will look like this:
+
+<div align="center"><img src="https://github.com/bboyho/Fingerprint_Scanner-TTL/blob/master/Documentation/FTDI_SDK.jpg" title="FPS opened w/ 3.3V FTDI"></div>
+
+The _FirmwareVersion_ and the _DeviceSN_ might be different depending on the manufacturer and the serial number that it was assigned.
 
 ### Enrolling
 
