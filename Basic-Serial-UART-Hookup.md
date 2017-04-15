@@ -1,6 +1,6 @@
 # Basic Serial UART Connection w/ 4 Wire JST SH Cable
 
-The fingerprint scanner requires a serial UART connection and power. Below is the pinouts for the fingerprint scanner which was listed in the datasheet:
+The fingerprint scanner requires a serial UART connection and power. The image below provides the pinouts for the fingerprint scanner which was listed in the datasheet:
 
 <div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/FPS_Pinouts.jpg" title="FPS Pinouts"></div> 
 
