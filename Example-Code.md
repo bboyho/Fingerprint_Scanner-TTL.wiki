@@ -39,10 +39,54 @@ After wiring the circuit up, it should look like this:
 
 Testing this with an Arduino Uno and the serial passthrough code [https://learn.sparkfun.com/tutorials/xbee-shield-hookup-guide#example-communication-test](https://learn.sparkfun.com/tutorials/xbee-shield-hookup-guide#example-communication-test), I was able to connect to the SDK demo software. This might be another alternative if you not have a 3.3V FTDI to connect to your fingerprint scanner. You just need to make sure that have the correct logic level translation, are selecting a COM port that is lower than COM10 (the lower COM number, the better; COM3 is the lowest that you can use), and selecting a baud rate of 9600 in the SDK demo software. 
 
-# Using the FPS_GT511C3 Library for Arduino
+insert image SDK with ArduinoSoftwareSerial.jpg
+hit reset for software serial after upload
+
+
+# Hawley's FPS_GT511C3 Library for Arduino
 
 If you were using a ATmega328P bootloaded with Arduino (i.e [RedBoard Programmed with Arduino](https://www.sparkfun.com/products/13975) or [Arduino Uno](https://www.sparkfun.com/products/11021) ) to utilize the features of the fingerprint scanner, you would need to write code based off ADH-Tech's demo SDK software and the protocol commands. Luckily, there was someone in the community that wrote some example code to blink the blue LED, enroll, and identify the fingerprint that was saved in the local database. Hawley's code handles a lot of the complicated protocol commands. This library is limited in functionality compared to the SDK demo and it would require more code to utilize all the features of the fingerprint scanner like in the Demo SDK. If you look at the comments in the FPS_GT511C3's library, certain functions were not implemented due to the Atmega328P's memory restrictions. Certain functions were also not needed when it was originally written. The FPS_GT511C3 library and example code works with the GT511C3 and GT511C1R models.
     
+### Basic Serial Test w/ _FPS_Blink.ino_
+
+
+
+### Enrolling w/ _FPS_Enroll.ino_
+
+ID 2
+
+    Press finger to Enroll #3
+    Remove finger
+    Press same finger again
+    Remove finger
+    Press same finger yet again
+    Remove finger
+    Enrolling Successfull
+
+
+
+ID 3
+
+    Press finger to Enroll #4
+    Remove finger
+    Press same finger again
+    Failed to capture second finger
+
+### Identifying w _FPS_IDFinger.no_
+
+    Verified ID:0
+    Finger not found
+    Finger not found
+    Verified ID:0
+    Verified ID:0
+    Please press finger
+    Please press finger
+    Please press finger
+    Verified ID:2
+    Please press finger
+    Verified ID:2
+    Please press finger
+
 ### Software Serial w/ Other Microcontrollers
 
 The demo code was originally designed for the ATmega328P on the Arduino Uno. If you were using it with ATmega2560 (i.e. Arduino Mega 2560) or ATmega32U4 (i.e. Arduino Leonardo, Pro Micro 5V/16MHz, Pro Micro 3.3V/8Mhz, FioV3, etc.), you would need to re-configure the software serial pin definitions and adjust the connections. Not all the pins can support change interrupts for a serial Rx pin as stated in the limitations depending on what Arduino microcontroller is used. For more information, try looking at the reference language for the Software Serial library => [https://www.arduino.cc/en/Reference/SoftwareSerial](https://www.arduino.cc/en/Reference/SoftwareSerial). To use the FPS on an Arduino Uno or Arduino Leonardo, you would just need to comment out the line where it says:
@@ -53,4 +97,4 @@ and uncomment out the line here:
 
     SoftwareSerial fps(10, 11); // (Arduino SS_RX = pin 10, Arduino SS_TX = pin 11)
 
-_Caution: The FPS_GT511C3 library might not work for all microcontrollers using the Arduino IDE. As you move away from the Atmega328P family, you may need to modify the code or port the library over to get it working. It would be easier and faster to just have a RedBoard handle the FPS code. If a fingerprint is valid or invalid, you could just write additional code to have the Atmega328P send serial data to the other microcontroller.)_
+_Caution: The FPS_GT511C3 library might not work for all microcontrollers using the Arduino IDE. As you move away from the ATmega328P family, you may need to modify the code or port the library over to get it working. It would be easier and faster to just have a RedBoard handle the FPS code. If a fingerprint is valid or invalid, you could just write additional code to have the Atmega328P send serial data to the other microcontroller.)_
