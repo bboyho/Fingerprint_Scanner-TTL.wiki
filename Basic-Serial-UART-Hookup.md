@@ -33,7 +33,7 @@ If you were using the JST-SH cable, you would be wiring the black wire to pin 1 
 
 <div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/FPS_Hookup.jpg" title="FPS Pinout w/ Custom Adapter for FTDI"></div>
 
-Once you have connected the fingerprint scanner and FTDI to your computer, the green LED will light up. This indicates that the fingerprint scanner is powered.
+Once you have connected the fingerprint scanner and FTDI to your computer, the green LED will light up. This indicates that the fingerprint scanner is powered:
 
 <div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/FTDIFPSPower.jpg" title="FTDIFPSPower"></div>
 
