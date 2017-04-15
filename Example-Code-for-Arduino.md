@@ -87,6 +87,9 @@ ID: 3
     Verified ID:2
     Please press finger
 
+warm to touch... don't turn it on for so loong....
+
+
 ### Software Serial w/ Other Microcontrollers
 
 The demo code was originally designed for the ATmega328P on the Arduino Uno. If you were using it with ATmega2560 (i.e. Arduino Mega 2560) or ATmega32U4 (i.e. Arduino Leonardo, Pro Micro 5V/16MHz, Pro Micro 3.3V/8Mhz, FioV3, etc.), you would need to re-configure the software serial pin definitions and adjust the connections. Not all the pins can support change interrupts for a serial Rx pin as stated in the limitations depending on what Arduino microcontroller is used. For more information, try looking at the reference language for the Software Serial library => [https://www.arduino.cc/en/Reference/SoftwareSerial](https://www.arduino.cc/en/Reference/SoftwareSerial). To use the FPS on an Arduino Uno or Arduino Leonardo, you would just need to comment out the line where it says:
