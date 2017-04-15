@@ -11,6 +11,8 @@ It is recommended to use a dedicated bi-directional LLC [ [https://www.sparkfun.
           Vin (3.3V~6V)    (Pin 4) <->        HV             <->      5V
                                               LV             <->     3.3V
 
+<div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/FPSLLCArduino.jpg" title="Fingerprint Scanner - LLC - Arduino"></div>
+
 ### 2.) Voltage Division w/ 3x 10kOhm Resistors
 
 Otherwise, you could use 3x 10kOhm resistors [ [https://www.sparkfun.com/products/11508](https://www.sparkfun.com/products/11508) ] to divide the voltage from a 5V Arduino down to 3.3V FPS similar to the "Uni-Directional" application circuit on our old logic level converter as shown below:
