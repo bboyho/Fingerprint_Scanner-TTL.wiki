@@ -29,7 +29,7 @@ This will ensure that the connection is not loose when inserting it into a stand
 
 One method is to use break off some straight header pins. The JST-SH cable's stripped wires were soldered to a row of 1x6 header pins so that it can be inserted to the FTDI. Heat shrink was used to reinforce the solder joint. Make sure to remove the JST-SH SMD connector that is on the 4-wire jumper wire assembly. This is the same connector that is on the fingerprint scanner. You should be able to remove the connector easily with your hands without cutting any of the assembly off. The connections for the adapter are based on the pinout of the 3.3V FTDI basic breakout.
 
-If you were using the JST-SH cable, you would be wiring the black wire to pin 1 (next to the notch indicating the polarity on the fingerprint scanner to the Rx pin of your FTDI. For an example of the modified cable assembly, look below:
+If you were using the JST-SH cable, you would be wiring the black wire to pin 1 (next to the notch indicating the polarity on the fingerprint scanner to the Rx pin of your FTDI. Look below for an example of the modified cable assembly:
 
 <div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/FPS_Hookup.jpg" title="FPS Pinout w/ Custom Adapter for FTDI"></div>
 
@@ -39,13 +39,13 @@ If you were using the JST-SH cable, you would be wiring the black wire to pin 1 
 
 For basic operation with the demo software, I recommend checking out the demo software that is linked in the documents section of the product page. Each demo software is unique to that version of the fingerprint scanner and it might not work with the other versions. After connecting the fingerprint scanner to the FTDI, I was able to utilize all of the features as stated in the datasheet. These features in the demo software are based on the protocol commands.
 
-To use the demo SDK on a computer, you just need to:
+To use the demo SDK on a computer:
 
 1. Download the _SDK_DEMO.exe_ from the product page.
 2. Unzip the folder.
-3. Go to the directory that it was unzipped, which should look similar to this _...\Fingerprint Scanner GT-511C1R_SDK_20140312\GT-511C1R_SDK_20140312\Program_ .
+3. Go to the directory that it was unzipped, which should look similar to this: _...\Fingerprint Scanner GT-511C1R_SDK_20140312\GT-511C1R_SDK_20140312\Program_ .
 4. Open the *SDK_DEMO.exe* executable. 
-5. Select the COM port that the FTDI enumerated COM number in the serial port number's drop down menu. _Note: available COM ports range from COM3 to COM10. If your USB-to-serial converter enumerates to a number higher than that, you would need to go to your computer's device manager to force it to a lower COM port number._
+5. Select the COM port that the FTDI enumerated COM number in the Serial Port Number's drop down menu. _Note: The available COM ports range from _COM3_ to _COM10_. If your USB-to-serial converter enumerates to a number higher than that, you would need to go to your computer's device manager to force it to a lower COM port number._
 6. Click on the _Open_ button.
 
 The image below shows how the _SDK_DEMO.exe_ looks like before connecting:
@@ -56,7 +56,7 @@ Once the demo SDK has been opened it will look like this:
 
 <div align="center"><img src="https://github.com/bboyho/Fingerprint_Scanner-TTL/blob/master/Documentation/FTDI_SDK.jpg" title="FPS opened w/ 3.3V FTDI"></div>
 
-The _FirmwareVersion_ and the _DeviceSN_ might be different depending on the manufacturer and the serial number that it was assigned.
+The _FirmwareVersion_ and _DeviceSN_ might be different depending on the manufacturer and serial number that it was assigned.
 
 ### Enrolling
 
