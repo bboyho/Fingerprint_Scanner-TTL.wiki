@@ -75,7 +75,7 @@ To enroll a fingerprint:
 3. Place a finger on the FPS. The output will state that it is _"Processing Fingerprint..."_
 4. Remove your finger when it asks for _"to input finger2!"_
 5. Place and remove your finger until the FPS has successfully read your fingerprint 3x.
-6. A notification will be provided when you have enrolled your fingerprint successfully. For template 0, it will respond by saying: _"Enroll Ok (ID=0)!"_ At this point, the fingerprint scanner's blue LED will turn off.
+6. A notification will be provided when you have enrolled your fingerprint successfully. For template _0_, it will respond by saying: _"Enroll Ok (ID=0)!"_ At this point, the fingerprint scanner's blue LED will turn off.
 
 If the scanner is not able to recognize a unique fingerprint or detect the finger that was placed on the scanner, it will stop the enrollment and respond with a _"timeout!"_ . If the scanner is not able to recognize the fingerprint at anytime during the enrollment, you will receive a response: _"The enrollment is failed!"_ Make sure that there is sufficient contact with the scanner and that the finger is placed in the same position during enrollment.
 
