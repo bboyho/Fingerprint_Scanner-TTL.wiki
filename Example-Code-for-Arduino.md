@@ -35,17 +35,16 @@ After wiring the circuit up, it should look like this:
 
 <div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/FPSVoltageDivisionArduino.jpg" title="Fingerprint Scanner - voltage division - Arduino"></div>
 
-# Using Demo Software Development Kit (SDK) w/ an Arduino Microcontroller
+# Using _SDK_Demo.exe_ w/ _FPS_Serial_Passthrough.ino_
 
-Testing this with an Arduino Uno and the serial passthrough code [https://learn.sparkfun.com/tutorials/xbee-shield-hookup-guide#example-communication-test](https://learn.sparkfun.com/tutorials/xbee-shield-hookup-guide#example-communication-test), I was able to connect to the SDK demo software. This might be another alternative if you not have a 3.3V FTDI to connect to your fingerprint scanner. You just need to make sure that have the correct logic level translation, are selecting a COM port that is lower than COM10 (the lower COM number, the better; COM3 is the lowest that you can use), and selecting a baud rate of 9600 in the SDK demo software. 
+Testing this with a Arduino Uno based microcontroller (i.e [RedBoard Programmed with Arduino](https://www.sparkfun.com/products/13975) or [Arduino Uno](https://www.sparkfun.com/products/11021) ) and the [serial passthrough code](https://github.com/bboyho/Fingerprint_Scanner-TTL/blob/master/FPS_GT511C3/Examples/FPS_Serial_Passthrough/FPS_Serial_Passthrough.ino), I was able to connect to the SDK demo software provided on the fingerprint scanner's product page. This might be another alternative if you do not have a 3.3V FTDI to connect to your fingerprint scanner. You just need to make sure that have the correct logic level translation, are selecting a COM port that is lower than COM10 (the lower COM number, the better; COM3 is the lowest that you can use), and selecting a baud rate of *9600* in the SDK demo software. After uploading the serial passthrough code or powering the Arduino for the first time during the session, you will need to press the reset button. The image below shows the SDK_Demo before it is opened with an Arduino on _COM7_ and a baud of _9600_:
 
-insert image SDK with ArduinoSoftwareSerial.jpg
-hit reset for software serial after upload
-
+<div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/ArduinoSoftwareSerial.jpg
+"SDKSerialPassthroughArduino"></div>
 
 # Hawley's FPS_GT511C3 Library for Arduino
 
-If you were using a ATmega328P bootloaded with Arduino (i.e [RedBoard Programmed with Arduino](https://www.sparkfun.com/products/13975) or [Arduino Uno](https://www.sparkfun.com/products/11021) ) to utilize the features of the fingerprint scanner, you would need to write code based off ADH-Tech's demo SDK software and the protocol commands. Luckily, there was someone in the community that wrote some example code to blink the blue LED, enroll, and identify the fingerprint that was saved in the local database. Hawley's code handles a lot of the complicated protocol commands. This library is limited in functionality compared to the SDK demo and it would require more code to utilize all the features of the fingerprint scanner like in the Demo SDK. If you look at the comments in the FPS_GT511C3's library, certain functions were not implemented due to the Atmega328P's memory restrictions. Certain functions were also not needed when it was originally written. The FPS_GT511C3 library and example code works with the GT511C3 and GT511C1R models.
+To utilize the features of the fingerprint scanner with an Arduino, you would need to write code based off ADH-Tech's demo SDK software and the protocol commands. Luckily, there was someone in the community that wrote some example code to blink the blue LED, enroll, and identify the fingerprint that was saved in the local database. Hawley's code handles a lot of the complicated protocol commands. This library is limited in functionality compared to the SDK demo and it would require more code to utilize all the features of the fingerprint scanner like in the Demo SDK. If you look at the comments in the FPS_GT511C3's library, certain functions were not implemented due to the Atmega328P's memory restrictions. Certain functions were also not needed when it was originally written. The FPS_GT511C3 library and example code works with the GT511C3 and GT511C1R models.
     
 ### Basic Serial Test w/ _FPS_Blink.ino_
 
