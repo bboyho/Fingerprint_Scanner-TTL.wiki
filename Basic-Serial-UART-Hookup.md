@@ -33,6 +33,10 @@ If you were using the JST-SH cable, you would be wiring the black wire to pin 1 
 
 <div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/FPS_Hookup.jpg" title="FPS Pinout w/ Custom Adapter for FTDI"></div>
 
+Once you have connected the fingerprint scanner and FTDI to your computer, the green LED will light up. This indicates that the fingerprint scanner is powered.
+
+<div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/FTDIFPSPower.jpg" title="FTDIFPSPower"></div>
+
 # Demo Software Development Kit (SDK) w/ a FTDI
 
 ### Opening and Connecting to the SDK Demo Software
@@ -60,4 +64,22 @@ The _FirmwareVersion_ and _DeviceSN_ might be different depending on the manufac
 
 ### Enrolling
 
-To enroll a fingerprint to the module, you would need to enroll your finger three times for the ID before the scanner can save it as a template. The template will have a number associated with the fingerprint scanner and it will be saved in its local database.
+To enroll a fingerprint to the module, you would need to enroll your finger three times for the ID before the scanner can save it as a template. The blue LED will light up too begin reading your fingerprint:
+
+<div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/FTDIFPSScan.jpg" title="Scanning"></div>
+
+To enroll a fingerprint:
+
+1.) Select an ID that has no fingerprint template stored by adjusting the number in the _ID:_ field. For this example, we will assume that there is nothing in template _"0"_ .
+2.) Press the _Enroll_ button. The _SDK_Demo.exe_ will respond in the _Result:_ output by requesting _"to input finger1!"_
+3.) Place a finger on the FPS. The output will state that it is _"Processing Fingerprint..."_
+4.) Remove your finger when it asks for _"to input finger2!"_
+5.) Place and remove your finger until the FPS has successfully read your fingerprint 3x.
+6.) A notification will be provided when you have enrolled your fingerprint successfully. For template 0, it will respond by saying: _"Enroll Ok (ID=0)!"_ At this point, the fingerprint scanner's blue LED will turn off.
+
+If the scanner is not able to recognize a unique fingerprint or detect the finger that was placed on the scanner, it will stop the enrollment and respond with a _"timeout!"_ . If the scanner is not able to recognize the fingerprint at anytime during the enrollment, you will receive a response: _"The enrollment is failed!"_ Make sure that there is sufficient contact with the scanner and that the finger is placed in the same position during enrollment.
+
+The template will have a number associated with the fingerprint scanner and it will be saved in its local database. 
+
+### Identifying
+
