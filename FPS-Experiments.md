@@ -2,11 +2,11 @@
 
 Underneath the enclosure, the scanner uses 8 blue LEDs and tiny camera to read a fingerprint. The processor on the back of the board processes whatever is placed on top of the scanner's enclosure. Here is an image that shows the fingerprint scanner that was carefully opened:
 
-<div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/GT-511C1ROpenedTopView.jpg" title="GT-511C1R Opened" width="30%" ></div>
+<div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/GT-511C1ROpenedTopView.jpg" title="GT-511C1R Opened" width="30%"></div>
 
 ### Hand Drawn Fingerprint
 
-<div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/FingerprintScribble.jpg" title="Hand Drawn Fingerprint (i.e. Scribbles) w/ Fiducials"></div>
+<div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/FingerprintScribble.jpg" title="Hand Drawn Fingerprint (i.e. Scribbles) w/ Fiducials"width="30%"></div>
 
 
 <div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/FingerprintScribbleScan.jpg" title="Scanning the Hand Drawn Fingerprint"></div>
