@@ -29,7 +29,7 @@ This will ensure that the connection is not loose when inserting it into a stand
 
 One method is to use break off some straight header pins. The JST-SH cable's stripped wires were soldered to a row of 1x6 header pins so that it can be inserted to the FTDI. Heat shrink was used to reinforce the solder joint. Make sure to remove the JST-SH SMD connector that is on the 4-wire jumper wire assembly. This is the same connector that is on the fingerprint scanner. You should be able to remove the connector easily with your hands without cutting any of the assembly off. The connections for the adapter are based on the pinout of the 3.3V FTDI basic breakout.
 
-If you were using the JST-SH cable, you would be wiring the black wire to pin 1 (next to the notch indicating the polarity on the scanner to the Rx pin of your FTDI. Look below for an example of the modified cable assembly:
+If you were using the JST-SH cable, you would be wiring the black wire to pin 1 (next to the notch indicating the polarity on the scanner) to the Rx pin of your FTDI. Look below for an example of the modified cable assembly:
 
 <div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/FPS_Hookup.jpg" title="FPS Pinout w/ Custom Adapter for FTDI"></div>
 
