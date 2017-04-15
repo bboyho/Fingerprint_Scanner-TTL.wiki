@@ -44,19 +44,31 @@ Testing this with a Arduino Uno based microcontroller (i.e [RedBoard Programmed 
 
 # Hawley's FPS_GT511C3 Library for Arduino
 
-To utilize the features of the fingerprint scanner with an Arduino, you would need to write code based off ADH-Tech's demo SDK software and the protocol commands. Luckily, there was someone in the community that wrote a library and example code. Hawley's code does most of the leg work for you and handles a lot of the complicated protocol commands. This library is limited in functionality compared to the _SDK_Demo.exe_ and it would require more code to utilize all the features of the fingerprint scanner used in the SDK. If you look at the comments in the FPS_GT511C3's library, certain functions were not implemented due to the Atmega328P's memory restrictions. Certain functions were also not needed when it was originally written. The three example codes have a specific funcionality to:
+To utilize the features of the fingerprint scanner with an Arduino, you would need to write code based off ADH-Tech's demo SDK software and the protocol commands. Luckily, there was someone in the community that wrote a library and example code. Hawley's code does most of the leg work for you and handles a lot of the complicated protocol commands.  This library is limited in functionality compared to the _SDK_Demo.exe_ and it would require more code to utilize all the features of the fingerprint scanner used in the SDK. If you look at the comments in the FPS_GT511C3's library, certain functions were not implemented due to the Atmega328P's memory restrictions. Certain functions were also not needed when it was originally written. The FPS_GT511C3 library and example code works with the GT511C3 and GT511C1R models. 
 
-1. [blink the blue LED](https://github.com/bboyho/Fingerprint_Scanner-TTL/wiki/Example-Code-for-Arduino#basic-serial-test-w-fps_blinkino)
-2. enroll
-3. identify the fingerprint that was saved in the local database.
+Three features were simplified in the examples code to:
 
-The FPS_GT511C3 library and example code works with the GT511C3 and GT511C1R models.
+1. Blink the blue LED
+2. Enroll
+3. Identify the fingerprint that was saved in the local database.
     
-### Basic Serial Test w/ _FPS_Blink.ino_
+### 1.) Basic Serial Test w/ _FPS_Blink.ino_
 
+The [FPS_Blink.ino](https://github.com/bboyho/Fingerprint_Scanner-TTL/blob/master/FPS_GT511C3/Examples/FPS_Blink/FPS_Blink.ino) sketch is a basic test to see if the Arduino is able to talk with the fingerprint scanner through the serial UART. As a basic sanity check, I recommend testing this code to make sure that your connections are correct and the fingerprint is able to send/receive commands. The code sets up a the Arduino's hardware serial UART for debugging and tells the scanner to send serial debug messages. The code also initializes the connection with the fingerprint scanner.
 
+Once the setup is complete, the Arduino will tell the fingerprint scanner to toggle the blue LED. By opening the serial monitor with 9600 baud, you should see this output repeat:
+
+    FPS - Open
+    FPS - SEND: "55 AA 01 00 00 00 00 00 01 00 01 01"
+    FPS - RECV: "55 AA 01 00 00 00 00 00 30 00 30 01"
+
+    FPS - LED on
+    FPS - SEND: "55 AA 01 00 01 00 00 00 12 00 13 01"
+    FPS - RECV: "55 AA 01 00 00 00 00 00 30 00 30 01"
 
 ### Enrolling w/ _FPS_Enroll.ino_
+
+The [_FPS_Enroll.ino_](https://github.com/bboyho/Fingerprint_Scanner-TTL/blob/master/FPS_GT511C3/Examples/FPS_Enroll/FPS_Enroll.ino) is used for enrolling a fingerprint. The fingerprint will save in a template within the scanner's local database.
 
 ID: 2
 
