@@ -41,9 +41,12 @@ For basic operation with the demo software, I recommend checking out the demo so
 
 To use the demo SDK on a computer, you just need to:
 
-1. Open the *SDK_DEMO.exe* executable
-2. Select the COM port that the FTDI enumerated COM number in the serial port number's drop down menu
-3. Click on the _Open_ button.
+1. Download the _demo SDK_ from the product page.
+2. Unzip the folder.
+3. Got to the directory that it was unzipped. It should look like ...\Fingerprint Scanner GT-511C1R_SDK_20140312\GT-511C1R_SDK_20140312\Program .
+4. Open the *SDK_DEMO.exe* executable
+5. Select the COM port that the FTDI enumerated COM number in the serial port number's drop down menu
+6. Click on the _Open_ button.
 
 The available COM ports range from COM3 to COM10. If your USB-to-serial converter enumerates to a number higher than that, you would need to go to your computer's device manager to force it to a lower COM port number.
 
