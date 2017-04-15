@@ -53,7 +53,7 @@ If you were using a ATmega328P bootloaded with Arduino (i.e [RedBoard Programmed
 
 ### Enrolling w/ _FPS_Enroll.ino_
 
-ID 2
+ID: 2
 
     Press finger to Enroll #3
     Remove finger
@@ -65,14 +65,14 @@ ID 2
 
 
 
-ID 3
+ID: 3
 
     Press finger to Enroll #4
     Remove finger
     Press same finger again
     Failed to capture second finger
 
-### Identifying w _FPS_IDFinger.no_
+### Identifying w/ _FPS_IDFinger.no_
 
     Verified ID:0
     Finger not found
