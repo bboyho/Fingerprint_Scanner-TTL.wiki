@@ -23,3 +23,5 @@ I was interested in seeing if the fingerprint scanner was able to identify any o
 a SparkFun board, and the palm of my hand.
 
 <div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/GetImageSparkFun.bmp" title="SparkFun EL Sequencer Silskcreen"></div>
+
+palm... lower probability recognize
