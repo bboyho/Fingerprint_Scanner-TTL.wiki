@@ -46,7 +46,7 @@ Testing this with a Arduino Uno based microcontroller (i.e [RedBoard Programmed 
 
 To utilize the features of the fingerprint scanner with an Arduino, you would need to write code based off ADH-Tech's demo SDK software and the protocol commands. Luckily, there was someone in the community that wrote a library and example code. Hawley's code does most of the leg work for you and handles a lot of the complicated protocol commands. This library is limited in functionality compared to the _SDK_Demo.exe_ and it would require more code to utilize all the features of the fingerprint scanner used in the SDK. If you look at the comments in the FPS_GT511C3's library, certain functions were not implemented due to the Atmega328P's memory restrictions. Certain functions were also not needed when it was originally written. The three example codes have a specific funcionality to:
 
-1. blink the blue LED
+1. [blink the blue LED](https://github.com/bboyho/Fingerprint_Scanner-TTL/wiki/Example-Code-for-Arduino#basic-serial-test-w-fps_blinkino)
 2. enroll
 3. identify the fingerprint that was saved in the local database.
 
