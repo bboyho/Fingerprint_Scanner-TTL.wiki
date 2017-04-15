@@ -8,7 +8,7 @@ Below are other tutorials and project examples using an Arduino:
 
 * [Homautomaion - Playing with finger print scanner (FPS) on arduino](http://www.homautomation.org/2014/10/11/playing-with-finger-print-scanner-fps-on-arduino/)
 
-* [Fellowship of the Things! - SparkFun's Internet of Things Episode 1: AirLock project w/ 3 Factor Authentication](https://www.youtube.com/watch?v=UJPPSyxWGGg&feature=youtu.be&t=3m56s) and [GitHub Repo for IoT 3 Factor Verification](https://github.com/sparkfun/IoT_Airlock/blob/master/Arduino/Three_step_varification_code/Three_step_varification_sensor_code.ino)
+* [SparkFun's Fellowship of the Things! - Internet of Things Ep 1: AirLock Demo Project w/ 3 Factor Authentication](https://www.youtube.com/watch?v=UJPPSyxWGGg&feature=youtu.be&t=3m56s) and [GitHub Repo for IoT 3 Factor Verification](https://github.com/sparkfun/IoT_Airlock/blob/master/Arduino/Three_step_varification_code/Three_step_varification_sensor_code.ino)
 
 **Raspberry Pi Example Code**
 
