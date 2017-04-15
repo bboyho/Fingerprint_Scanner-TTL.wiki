@@ -17,7 +17,7 @@ After wiring the circuit up, it should look like this:
 
 ### 2.) Voltage Division w/ 3x 10kOhm Resistors
 
-Otherwise, you could use 3x [10kOhm resistors](https://www.sparkfun.com/products/11508) to divide the voltage from a 5V Arduino down to 3.3V FPS similar to the "Uni-Directional" application circuit on our old logic level converter as shown below:
+Otherwise, you could use 3x [10kOhm resistors](https://www.sparkfun.com/products/11508) to [divide the voltage](https://learn.sparkfun.com/tutorials/voltage-dividers) from a 5V Arduino down to 3.3V FPS similar to the "Uni-Directional" application circuit on our old logic level converter as shown below:
 
 <a href="https://cdn.sparkfun.com/assets/b/0/e/1/0/522637c6757b7f2b228b4568.png"><div align="center"><img src="https://cdn.sparkfun.com/assets/b/0/e/1/0/522637c6757b7f2b228b4568.png" title="SparkFun Logic Level Converter [BOB_11978]"></div></a>
 
