@@ -44,7 +44,13 @@ Testing this with a Arduino Uno based microcontroller (i.e [RedBoard Programmed 
 
 # Hawley's FPS_GT511C3 Library for Arduino
 
-To utilize the features of the fingerprint scanner with an Arduino, you would need to write code based off ADH-Tech's demo SDK software and the protocol commands. Luckily, there was someone in the community that wrote some example code to blink the blue LED, enroll, and identify the fingerprint that was saved in the local database. Hawley's code handles a lot of the complicated protocol commands. This library is limited in functionality compared to the SDK demo and it would require more code to utilize all the features of the fingerprint scanner like in the Demo SDK. If you look at the comments in the FPS_GT511C3's library, certain functions were not implemented due to the Atmega328P's memory restrictions. Certain functions were also not needed when it was originally written. The FPS_GT511C3 library and example code works with the GT511C3 and GT511C1R models.
+To utilize the features of the fingerprint scanner with an Arduino, you would need to write code based off ADH-Tech's demo SDK software and the protocol commands. Luckily, there was someone in the community that wrote a library and example code. Hawley's code does most of the leg work for you and handles a lot of the complicated protocol commands. This library is limited in functionality compared to the _SDK_Demo.exe_ and it would require more code to utilize all the features of the fingerprint scanner used in the SDK. If you look at the comments in the FPS_GT511C3's library, certain functions were not implemented due to the Atmega328P's memory restrictions. Certain functions were also not needed when it was originally written. The three example codes have a specific funcionality to:
+
+1. blink the blue LED
+2. enroll
+3. identify the fingerprint that was saved in the local database.
+
+The FPS_GT511C3 library and example code works with the GT511C3 and GT511C1R models.
     
 ### Basic Serial Test w/ _FPS_Blink.ino_
 
