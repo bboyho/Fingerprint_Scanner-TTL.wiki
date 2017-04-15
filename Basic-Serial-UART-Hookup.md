@@ -60,7 +60,7 @@ Once the demo SDK has been opened it will look like this:
 
 <div align="center"><img src="https://github.com/bboyho/Fingerprint_Scanner-TTL/blob/master/Documentation/FTDI_SDK.jpg" title="FPS opened w/ 3.3V FTDI"></div>
 
-The _FirmwareVersion_ and _DeviceSN_ might be different depending on the manufacturer and serial number that it was assigned.
+The _FirmwareVersion_ and _DeviceSN_ might be different depending on the manufacturer and serial number that it was assigned. We will go over two features that are frequently used in this section. If you are interested, feel free to experiment and test the other features.
 
 ### Enrolling
 
