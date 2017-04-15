@@ -83,3 +83,4 @@ The template will have a number associated with the fingerprint scanner and it w
 
 ### Identifying
 
+After enrolling, you will want to test to see if the fingerprint can be identified. To test and verify, press on the _Identify(1:N)_ . The blue LED will being to light up and a request to _"Input finger!"_ The SDK_DEMO.exe will check through the local database to see if it can recognize fingerprint against the saved fingerprint templates. If successful, it will respond with an ID that matches and the time it took to identify: "ID=0: 546ms;"
