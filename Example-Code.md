@@ -2,7 +2,7 @@
 
 ### 1.) Dedicated Bi-Directional Logic Level Converter (LLC)
 
-It is recommended to use a dedicated bi-directional LLC [ [https://www.sparkfun.com/products/12009](https://www.sparkfun.com/products/12009) ] for a reliable connection if you are using a 5V Arduino microcontroller:
+It is recommended to use a dedicated [bi-directional LLC](https://www.sparkfun.com/products/12009) for a reliable connection if you are using a 5V Arduino microcontroller:
 
        Fingerprint Scanner (Pin #) <-> Logic Level Converter <-> 5V Arduino w/ Atmega328P
          UART_TX (3.3V TTL)(Pin 1) <->     LV4 <-> HV4       <->  RX (pin 4)
@@ -17,9 +17,7 @@ After wiring the circuit up, it should look like this:
 
 ### 2.) Voltage Division w/ 3x 10kOhm Resistors
 
-Otherwise, you could use 3x 10kOhm resistors [ [https://www.sparkfun.com/products/11508](https://www.sparkfun.com/products/11508) ] to divide the voltage from a 5V Arduino down to 3.3V FPS similar to the "Uni-Directional" application circuit on our old logic level converter as shown below:
-
-After wiring the circuit up, it should look like this:
+Otherwise, you could use 3x [10kOhm resistors](https://www.sparkfun.com/products/11508) to divide the voltage from a 5V Arduino down to 3.3V FPS similar to the "Uni-Directional" application circuit on our old logic level converter as shown below:
 
 <a href="https://cdn.sparkfun.com/assets/b/0/e/1/0/522637c6757b7f2b228b4568.png"><div align="center"><img src="https://cdn.sparkfun.com/assets/b/0/e/1/0/522637c6757b7f2b228b4568.png" title="SparkFun Logic Level Converter [BOB_11978]"></div></a>
 
@@ -32,6 +30,8 @@ Below is the connection between the FPS, 5V Arduino, and resistors for voltage d
                                 <->    Vin (3.3V~6V)   (Pin 4) <->                 <->        5V
     			    
 _Note: You can add the two 10kOhm [resistors in series](https://learn.sparkfun.com/tutorials/resistors#series-and-parallel-resistors) for 20kOhms. =)_
+
+After wiring the circuit up, it should look like this:
 
 <div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/FPSVoltageDivisionArduino.jpg" title="Fingerprint Scanner - voltage division - Arduino"></div>
 
