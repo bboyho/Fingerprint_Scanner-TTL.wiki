@@ -64,7 +64,7 @@ The _FirmwareVersion_ and _DeviceSN_ might be different depending on the manufac
 
 ### Enrolling
 
-To enroll a fingerprint to the module, you would need to enroll your finger three times for the ID before the scanner can save it as a template. The blue LED will light up too begin reading your fingerprint:
+To enroll a fingerprint to the module, you would need to enroll your finger three times for the ID before the scanner can save it as a template. The blue LED will light up to begin reading your fingerprint:
 
 <div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/FTDIFPSScan.jpg" title="Scanning"></div>
 
