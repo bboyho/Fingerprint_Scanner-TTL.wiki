@@ -23,7 +23,7 @@ If you are trying to verify a fingerprint, make sure to place the finger on the 
 
 ### 4.) Will the GT-511C1R fingerprint scanner work with the FPS_GT511C3 library?
 
-Each of the fingerprint scanners use the same command protocols so the Arduino example code can be used for any of the scanners. However, the library will not be compatible if you using a different scanner that is not manufactured by ADH-Tech.
+Yes, it will. It has been tested. Each of the fingerprint scanners use the same command protocols so the Arduino example code can be used for any of the scanners. However, the library will not be compatible if you using a different scanner that is not manufactured by ADH-Tech.
 
 ### 5.) Can I use an Arduino Due?
 
