@@ -12,6 +12,7 @@ I was interested in seeing if the fingerprint scanner was able to identify any o
 
 <div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/FingerprintScribbleScan.jpg" title="Scanning the Hand Drawn Fingerprint"></div>
 
+I was also interested in how it would look like when scanned. Luckily, the _SDK_Demo.exe_ had a feature to get the image and save as a bitmap.
 
 <div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/GetImageFingerDrawing.bmp" title="GetImage_Scribbles"></div>
 
