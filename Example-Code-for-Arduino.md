@@ -148,4 +148,4 @@ and uncomment out the line here:
 
 Once you change the code, make sure to rewire your connections to follow the pin definitions. 
 
-_Caution: The FPS_GT511C3 library might not work for all microcontrollers using the Arduino IDE. As you move away from the ATmega328P family, you may need to modify the code or port the library over to get it working. It would be easier and faster to just have a RedBoard handle the FPS code. If a fingerprint is valid or invalid, you could just write additional code to have the ATmega328P send serial data to the other microcontroller.)_
+_Caution: The FPS_GT511C3 library might not work for all microcontrollers using the Arduino IDE. As you move away from the ATmega328P family, you may need to modify the code or port the library over to get it working. It would be easier and faster to just have a RedBoard handle the FPS code. To use the fingerprint scanner, you could just write additional code to have the ATmega328P send serial data to the other microcontroller.)_
