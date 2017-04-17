@@ -37,15 +37,26 @@ After wiring the circuit up, it should look like this:
 
 # Using _SDK_Demo.exe_ w/ _FPS_Serial_Passthrough.ino_
 
-Testing this with a Arduino Uno based microcontroller (i.e [RedBoard Programmed with Arduino](https://www.sparkfun.com/products/13975) or [Arduino Uno](https://www.sparkfun.com/products/11021) ) and the [serial passthrough code](https://github.com/bboyho/Fingerprint_Scanner-TTL/blob/master/FPS_GT511C3/Examples/FPS_Serial_Passthrough/FPS_Serial_Passthrough.ino), I was able to connect to the SDK demo software provided on the fingerprint scanner's product page. This might be another alternative if you do not have a 3.3V FTDI to connect to your fingerprint scanner. You just need to make sure that have the correct logic level translation, are selecting a COM port that is lower than COM10 (the lower COM number, the better; COM3 is the lowest that you can use), and selecting a baud rate of *9600* in the SDK demo software. After uploading the serial passthrough code or powering the Arduino for the first time during the session, you will need to press the reset button. The image below shows the SDK_Demo before it is opened with an Arduino on _COM7_ and a baud of _9600_:
+Testing this with a Arduino Uno based microcontroller (i.e [RedBoard Programmed with Arduino](https://www.sparkfun.com/products/13975) or [Arduino Uno](https://www.sparkfun.com/products/11021) ) and the [serial passthrough code](https://github.com/bboyho/Fingerprint_Scanner-TTL/blob/master/FPS_GT511C3/Examples/FPS_Serial_Passthrough/FPS_Serial_Passthrough.ino), I was able to connect to the SDK demo software provided on the fingerprint scanner's product page. This might be another alternative if you do not have a 3.3V FTDI to connect to your fingerprint scanner. 
+
+To use the SDK demo with an Arduino microcontroller connected to the fingerprint scanner, you need to :
+
+1. Build a circuit between the Arduino and scanner using logic level translation. This is assuming that you are using a 5V Arduino.
+2. In the Arduion IDE, upload the _FPS_Serial_Passthrough.ino_ sketch to your Arduino.
+3. In the _SDK_demo.exe_ labeled _Serial Port Number_ , select a COM port that is lower than COM10 (COM3 should be the lowest that you can use).
+4. Select a baud rate of *9600* .
+5. After uploading the serial passthrough code or powering the Arduino for the first time during the session, you will need to reset the Arduino. Press the RESET button.
+6. After the Arduino initializes, press on the "Open" button in the SDK 
+
+The image below shows the SDK_Demo before it is opened with an Arduino on _COM7_ and a baud of _9600_ :
 
 <div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/ArduinoSoftwareSerial.jpg" title="SDKSerialPassthroughArduino"></div>
 
 # Hawley's FPS_GT511C3 Library for Arduino
 
-To utilize the features of the fingerprint scanner with an Arduino, you would need to write code based off ADH-Tech's demo SDK software and the protocol commands. Luckily, there was someone in the community that wrote a library and example code. Hawley's code does most of the leg work for you and handles a lot of the complicated protocol commands.  This library is limited in functionality compared to the _SDK_Demo.exe_ and it would require more code to utilize all the features of the fingerprint scanner used in the SDK. If you look at the comments in the FPS_GT511C3's library, certain functions were not implemented due to the Atmega328P's memory restrictions. Certain functions were also not needed when it was originally written. The FPS_GT511C3 library and example code works with the GT511C3 and GT511C1R models. 
+To utilize the features of the fingerprint scanner with an Arduino, you would need to write code based off ADH-Tech's demo SDK software and the protocol commands. Luckily, there was someone in the community that wrote a library and example code. Hawley's code does most of the leg work for you and handles a lot of the complicated protocol commands.  This library is limited in functionality compared to the _SDK_Demo.exe_ and it would require more code to utilize all the fingerprint scanner's features used in the SDK. If you look at the comments in the FPS_GT511C3's library, certain functions were not implemented due to the Atmega328P's memory restrictions. Certain functions were also not needed when it was originally written. The FPS_GT511C3 library and example code works with the GT511C3 and GT511C1R models. 
 
-Three features were simplified in the examples code to:
+Three features were simplified in each of the examples code to:
 
 1. Blink the blue LED
 2. Enroll
@@ -55,7 +66,7 @@ Three features were simplified in the examples code to:
 
 The [FPS_Blink.ino](https://github.com/bboyho/Fingerprint_Scanner-TTL/blob/master/FPS_GT511C3/Examples/FPS_Blink/FPS_Blink.ino) sketch is a basic test to see if the Arduino is able to talk with the fingerprint scanner through the serial UART. As a basic sanity check, I recommend testing this code to make sure that your connections are correct and the fingerprint is able to send/receive commands. The code sets up a the Arduino's hardware serial UART for debugging and tells the scanner to send serial debug messages. The code also initializes the connection with the fingerprint scanner.
 
-Once the setup is complete, the Arduino will tell the fingerprint scanner to toggle the blue LED. By opening the serial monitor with 9600 baud, you should see this output repeat:
+Once the setup is complete, the Arduino will tell the fingerprint scanner to toggle the blue LED. By opening the serial monitor with _9600_ baud, you should see this output:
 
     FPS - Open
     FPS - SEND: "55 AA 01 00 00 00 00 00 01 00 01 01"
@@ -65,30 +76,39 @@ Once the setup is complete, the Arduino will tell the fingerprint scanner to tog
     FPS - SEND: "55 AA 01 00 01 00 00 00 12 00 13 01"
     FPS - RECV: "55 AA 01 00 00 00 00 00 30 00 30 01"
 
+    FPS - LED off
+    FPS - SEND: "55 AA 01 00 00 00 00 00 12 00 12 01"
+    FPS - RECV: "55 AA 01 00 00 00 00 00 30 00 30 01"
+
+The code will repeat and toggle the LED while printing to the serial monitor.
+
 ### Enrolling w/ _FPS_Enroll.ino_
 
-The [_FPS_Enroll.ino_](https://github.com/bboyho/Fingerprint_Scanner-TTL/blob/master/FPS_GT511C3/Examples/FPS_Enroll/FPS_Enroll.ino) is used for enrolling a fingerprint. The fingerprint will save in a template within the scanner's local database.
+The [_FPS_Enroll.ino_](https://github.com/bboyho/Fingerprint_Scanner-TTL/blob/master/FPS_GT511C3/Examples/FPS_Enroll/FPS_Enroll.ino) is used for enrolling a fingerprint each time the Arduino is reset. The fingerprint will save in a template within the scanner's local database. The code will initialize like the _FPS_Blink.ino_ sketch. Instead of toggling the LED, the LED will remain on to scan a fingerprint. Before the end of the _setup()_ function, it will jump to the _Enroll()_ function. The _Enroll()_ function will look for an empty template ID and begin enrolling your fingerprint. Below is what to expect in the serial monitor when enrolling a finger successfully:
 
-ID: 2
+    ID: 2
+    
+        Press finger to Enroll #3
+        Remove finger
+        Press same finger again
+        Remove finger
+        Press same finger yet again
+        Remove finger
+        Enrolling Successful
 
-    Press finger to Enroll #3
-    Remove finger
-    Press same finger again
-    Remove finger
-    Press same finger yet again
-    Remove finger
-    Enrolling Successfull
+The scanner will reject a fingerprint if the scanner is not able to recognize your finger at anytime during the enrollment process. If your finger is not placed in the same position like the other scans, the template will not be saved. When this happens, you will need to restart the enrollment process. Below is what to expect when the scanner fails if the first scan does not match the second scan.
 
+    ID: 3
+    
+        Press finger to Enroll #4
+        Remove finger
+        Press same finger again
+        Failed to capture second finger
 
-
-ID: 3
-
-    Press finger to Enroll #4
-    Remove finger
-    Press same finger again
-    Failed to capture second finger
+Try enrolling a fingerprint by uploading the code and following the serial monitor's output. To enroll more than one fingerprint, just reset the Arduino. 
 
 ### Identifying w/ _FPS_IDFinger.no_
+
 
     Verified ID:0
     Finger not found
