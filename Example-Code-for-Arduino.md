@@ -58,9 +58,9 @@ To utilize the features of the fingerprint scanner with an Arduino, you would ne
 
 Three features were simplified in each of the examples code to:
 
-1. Blink the blue LED
-2. Enroll
-3. Identify the fingerprint that was saved in the local database.
+1. [Blink the blue LED](https://github.com/bboyho/Fingerprint_Scanner-TTL/wiki/Example-Code-for-Arduino#1-basic-serial-test-w-fps_blinkino)
+2. [Enroll](https://github.com/bboyho/Fingerprint_Scanner-TTL/wiki/Example-Code-for-Arduino#2-enrolling-w-fps_enrollino)
+3. [Identify the fingerprint that was saved in the local database.](https://github.com/bboyho/Fingerprint_Scanner-TTL/wiki/Example-Code-for-Arduino#3-identifying-w-fps_idfingerino)
     
 ### 1.) Basic Serial Test w/ _FPS_Blink.ino_
 
