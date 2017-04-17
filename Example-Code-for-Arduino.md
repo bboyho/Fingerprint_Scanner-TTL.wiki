@@ -111,7 +111,7 @@ Try enrolling a fingerprint by uploading the code and following the serial monit
 
 ### Identifying w/ _FPS_IDFinger.ino_
 
-The [_FPS_IDFinger.ino_](https://github.com/bboyho/Fingerprint_Scanner-TTL/blob/master/FPS_GT511C3/Examples/FPS_IDFinger/FPS_IDFinger.ino) sketch checks to see if a finger is on the scanner. Once a finger has been placed on the scanner, it checks the fingerprint against any of the fingerprints saved in the local database. You will be notified through the serial monitor whether the fingerprint matches an ID, if the fingerprint is not found, or when it fails to read the fingerprint. After checking and lifting your finger, it will request for another fingerprint to check.
+The [_FPS_IDFinger.ino_](https://github.com/bboyho/Fingerprint_Scanner-TTL/blob/master/FPS_GT511C3/Examples/FPS_IDFinger/FPS_IDFinger.ino) sketch checks to see if a finger is on the scanner. Once a finger has been placed on the scanner, it checks the fingerprint against any of the fingerprints saved in the local database. You will be notified through the serial monitor if the fingerprint matches an ID, if the fingerprint is not found, or when it fails to read the fingerprint. After checking and lifting your finger, it will request for another fingerprint to check.
 
 Below is what you would expect when using this example:
 
