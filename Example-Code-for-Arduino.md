@@ -132,7 +132,9 @@ Depending on what model you are using, make sure the number of IDs in the condit
 
 ### Software Serial w/ Other Microcontrollers
 
-The demo code was originally designed for the ATmega328P on the Arduino Uno. If you were using it with ATmega2560 (i.e. Arduino Mega 2560) or ATmega32U4 (i.e. Arduino Leonardo, Pro Micro 5V/16MHz, Pro Micro 3.3V/8Mhz, FioV3, etc.), you would need to re-configure the software serial pin definitions and adjust the connections. Not all the pins can support change interrupts for a serial Rx pin as stated in the limitations depending on what Arduino microcontroller is used. For more information, try looking at the reference language for the Software Serial library => [https://www.arduino.cc/en/Reference/SoftwareSerial](https://www.arduino.cc/en/Reference/SoftwareSerial). To use the FPS on an Arduino Uno or Arduino Leonardo, you would just need to comment out the line where it says:
+The demo code was originally designed for the ATmega328P on the Arduino Uno. If you were using it with ATmega2560 (i.e. Arduino Mega 2560) or ATmega32U4 (i.e. Arduino Leonardo, Pro Micro 5V/16MHz, Pro Micro 3.3V/8Mhz, FioV3, etc.), you would need to re-configure the software serial pin definitions and adjust the connections. Not all the pins can support change interrupts for a serial Rx pin depending on what Arduino microcontroller is used. For more information, try looking at the reference language for the [Software Serial library](https://www.arduino.cc/en/Reference/SoftwareSerial).
+
+To use the FPS on an Arduino Mega 2560 or Arduino Leonardo, you would just need to comment out the line where it says:
 
     SoftwareSerial fps(4, 5); // (Arduino SS_RX = pin 4, Arduino SS_TX = pin 5)
 
@@ -140,4 +142,6 @@ and uncomment out the line here:
 
     SoftwareSerial fps(10, 11); // (Arduino SS_RX = pin 10, Arduino SS_TX = pin 11)
 
-_Caution: The FPS_GT511C3 library might not work for all microcontrollers using the Arduino IDE. As you move away from the ATmega328P family, you may need to modify the code or port the library over to get it working. It would be easier and faster to just have a RedBoard handle the FPS code. If a fingerprint is valid or invalid, you could just write additional code to have the Atmega328P send serial data to the other microcontroller.)_
+Once you change the code, make sure to rewire your connections to follow the pin definitions. 
+
+_Caution: The FPS_GT511C3 library might not work for all microcontrollers using the Arduino IDE. As you move away from the ATmega328P family, you may need to modify the code or port the library over to get it working. It would be easier and faster to just have a RedBoard handle the FPS code. If a fingerprint is valid or invalid, you could just write additional code to have the ATmega328P send serial data to the other microcontroller.)_
