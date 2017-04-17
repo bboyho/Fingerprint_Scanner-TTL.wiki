@@ -64,7 +64,7 @@ Three features were simplified in each of the examples code to:
     
 ### 1.) Basic Serial Test w/ _FPS_Blink.ino_
 
-The [_FPS_Blink.ino_](https://github.com/bboyho/Fingerprint_Scanner-TTL/blob/master/FPS_GT511C3/Examples/FPS_Blink/FPS_Blink.ino) sketch is a basic test to see if the Arduino is able to talk with the fingerprint scanner through the serial UART. As a basic sanity check, I recommend testing this code to make sure that your connections are correct and the fingerprint is able to send/receive commands. The code sets up a the Arduino's hardware serial UART for debugging and tells the scanner to send serial debug messages. The code also initializes the connection with the fingerprint scanner.
+The [_FPS_Blink.ino_](https://github.com/bboyho/Fingerprint_Scanner-TTL/blob/master/FPS_GT511C3/Examples/FPS_Blink/FPS_Blink.ino) sketch is a basic test to see if the Arduino is able to talk with the fingerprint scanner through the serial UART. As a basic sanity check, it is recommended to test this code to make sure that your connections are correct and the fingerprint is able to send/receive commands. The code sets up a the Arduino's hardware serial UART for debugging and tells the scanner to send serial debug messages. The code also initializes the connection with the fingerprint scanner.
 
 Once the setup is complete, the Arduino will tell the fingerprint scanner to toggle the blue LED. By opening the serial monitor with _9600_ baud, you should see this output:
 
