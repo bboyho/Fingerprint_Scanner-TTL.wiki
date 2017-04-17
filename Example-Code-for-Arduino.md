@@ -39,8 +39,7 @@ After wiring the circuit up, it should look like this:
 
 Testing this with a Arduino Uno based microcontroller (i.e [RedBoard Programmed with Arduino](https://www.sparkfun.com/products/13975) or [Arduino Uno](https://www.sparkfun.com/products/11021) ) and the [serial passthrough code](https://github.com/bboyho/Fingerprint_Scanner-TTL/blob/master/FPS_GT511C3/Examples/FPS_Serial_Passthrough/FPS_Serial_Passthrough.ino), I was able to connect to the SDK demo software provided on the fingerprint scanner's product page. This might be another alternative if you do not have a 3.3V FTDI to connect to your fingerprint scanner. You just need to make sure that have the correct logic level translation, are selecting a COM port that is lower than COM10 (the lower COM number, the better; COM3 is the lowest that you can use), and selecting a baud rate of *9600* in the SDK demo software. After uploading the serial passthrough code or powering the Arduino for the first time during the session, you will need to press the reset button. The image below shows the SDK_Demo before it is opened with an Arduino on _COM7_ and a baud of _9600_:
 
-<div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/ArduinoSoftwareSerial.jpg
-"SDKSerialPassthroughArduino"></div>
+<div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/ArduinoSoftwareSerial.jpg" title="SDKSerialPassthroughArduino"></div>
 
 # Hawley's FPS_GT511C3 Library for Arduino
 
