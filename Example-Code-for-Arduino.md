@@ -84,7 +84,9 @@ The code will repeat and toggle the LED while printing to the serial monitor.
 
 ### Enrolling w/ _FPS_Enroll.ino_
 
-The [_FPS_Enroll.ino_](https://github.com/bboyho/Fingerprint_Scanner-TTL/blob/master/FPS_GT511C3/Examples/FPS_Enroll/FPS_Enroll.ino) is used for enrolling a fingerprint each time the Arduino is reset. The fingerprint will save in a template within the scanner's local database. The code will initialize like the _FPS_Blink.ino_ sketch. Instead of toggling the LED, the LED will remain on to scan a fingerprint. Before the end of the _setup()_ function, it will jump to the _Enroll()_ function. The _Enroll()_ function will look for an empty template ID and begin enrolling your fingerprint. Below is what to expect in the serial monitor when enrolling a finger successfully:
+The [_FPS_Enroll.ino_](https://github.com/bboyho/Fingerprint_Scanner-TTL/blob/master/FPS_GT511C3/Examples/FPS_Enroll/FPS_Enroll.ino) is used for enrolling a fingerprint each time the Arduino is reset. The fingerprint will save in a template within the scanner's local database. The code will initialize like the _FPS_Blink.ino_ sketch. Instead of toggling the LED, the LED will remain on to scan a fingerprint. Before the end of the _setup()_ function, it will jump to the _Enroll()_ function. The _Enroll()_ function will look for an empty template ID and begin enrolling your fingerprint.
+
+Below is what to expect in the serial monitor when enrolling a finger successfully:
 
     ID: 2
     
