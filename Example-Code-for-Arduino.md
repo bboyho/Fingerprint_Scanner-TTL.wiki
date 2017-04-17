@@ -98,7 +98,9 @@ Below is what to expect in the serial monitor when enrolling a finger successful
         Remove finger
         Enrolling Successful
 
-The scanner will reject a fingerprint if the scanner is not able to recognize your finger at anytime during the enrollment process. If your finger is not placed in the same position like the other scans, the template will not be saved. When this happens, you will need to restart the enrollment process. Below is what to expect when the scanner fails if the first scan does not match the second scan.
+The scanner will reject a fingerprint if the scanner is not able to recognize your finger at anytime during the enrollment process. If your finger is not placed in the same position like the other scans, the template will not be saved. When this happens, you will need to restart the enrollment process.
+
+Below is what to expect when the scanner fails if the first scan does not match the second scan.
 
     ID: 3
     
