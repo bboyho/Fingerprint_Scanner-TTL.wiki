@@ -1,6 +1,8 @@
+If you are interested, this section goes just a little further in how the command protocol functions.
+
 **Verifying the Checksum Value**
 
-To verify the check sum for the _command packet (command)_ or _response packet (acknowledge)_, you would add the bytes of the command start codes, device id, parameter, and command/response. Looking at the Arduino blink example, the serial monitor outputs :
+To verify the check sum for the _command packet (command)_ or _response packet (acknowledge)_, you would add the bytes of the command start codes, device id, parameter, and command/response. Looking at the Arduino [blink example](https://github.com/bboyho/Fingerprint_Scanner-TTL/blob/master/FPS_GT511C3/Examples/FPS_Blink/FPS_Blink.ino), the serial monitor outputs:
 
     FPS - Open
     FPS - SEND: "55 AA 01 00 00 00 00 00 01 00 01 01"
