@@ -1,30 +1,42 @@
 **Troubleshooting**
 
-*1.) Scanner Not Recognizing your Fingers?*
 
-There have been issues trying to enroll with the Arduino example code. This is usually due to fingers being dry and not having good contact on the scanner. The timing of your finger on the scanner is a little tricky too. I had to try enrolling a few times before it was able to enroll or identify my finger. This is common with any fingerprint scanner like the one that is on a smartphone. Try re-enrolling your finger.
+*1.) The fingerprint green LED indicates that it is powered and the connection is correct. However, there fingerprint scanner is not responding to any of the commands.*
 
-If you see this error in the SDK demo software, you probably did not place your finger on the fingerprint scanner sufficiently for each enrollment or did not have good contact:
+Make sure that there are no loose connections. Each of the cable's wire is relatively thin compared to the Arduino's socket. A small bump can break the connection requiring you to restart the Arduino. Make sure that you are also connecting the fingerprint scanner to your device correctly based on the Arduino model that you are using.
+
+*2.) Scanner not recognizing your fingers when enrolling?*
+
+There can be issues trying to enroll when using the Arduino example code. This is usually due to fingers being dry and not having good contact on the scanner. The finger has to have the same pressure applied and be placed in the same position for all three enrollments. The timing of your finger on the scanner is a little tricky too. I had to try a few times before it was able to enroll my finger. This is common with any fingerprint scanner like the one that is on a smartphone. If you see this error in the SDK demo software, you probably did not place your finger on the fingerprint scanner sufficiently for each enrollment:
+
+    Failed to capture second finger
+
+or 
 
     The enrollment is failed!
 
-Try placing your finger exactly the same for all three enrollments and ensure that your finger has good contact against the scanner.
+Try again by placing your finger on the scanner, resetting the Arduino, and following the output in the serial monitor. 
 
-*2.) Hardware Connections*
+*3.) Scanner not recognizing your fingers when verifying?*
 
-Also, make sure that there are no loose connections. The last thing to check is the connection between your scanner and Arduino. Each of the fingerprint scanners use the same command protocols so the Arduino example code in the Instructables tutorial can be used for any of the scanners.
+If you are trying to verify a fingerprint, make sure to place the finger on the scanner just like when it was enrolled. The same conditions for scanning a fingerprint apply as explained above for enrolling.
 
-*3.) Arduino Due?*
+*4.) Will the GT-511C1R fingerprint scanner work with the FPS_GT511C3 library?*
 
-Unfortunately, the Arduino example code does not work with the Arduino Due. You would need to modify the code and use it with the hardware serial UARTs because the Arduino Due does not support software serial. This might explain why there are compilation errors with the example code using the Arduino Due board definition [http://forum.arduino.cc/index.php?topic=142902.0](http://forum.arduino.cc/index.php?topic=142902.0) .
+Each of the fingerprint scanners use the same command protocols so the Arduino example code can be used for any of the scanners. However, the library will not be compatible if you using a different scanner that is not manufactured by ADH-Tech.
 
-warm to touch... don't turn it on for so loong....
+*5.) Can I use an Arduino Due?*
 
+Unfortunately, the Arduino example code does not work with the Arduino Due. You would need to modify the code and use it with the hardware serial UARTs because the Arduino Due does not support software serial. This old forum post might explain why there are compilation errors with the example code using the Arduino Due board definition [http://forum.arduino.cc/index.php?topic=142902.0](http://forum.arduino.cc/index.php?topic=142902.0) .
 
-**Dimensions**
+*6.) What are the dimensions of the fingerprint scanner?*
 
-The dimensions do not seem to be listed in the datasheet for the GT-511C3. The size should be the same as the GT-5111R model => [ pg 37 - [https://cdn.sparkfun.com/datasheets/Sensors/Biometric/GT-511C1R_datasheet_V2-2016-10-25.pdf](https://cdn.sparkfun.com/datasheets/Sensors/Biometric/GT-511C1R_datasheet_V2-2016-10-25.pdf) ]. 
+The dimensions do not seem to be listed in the datasheet for the GT-511C3. The size should be the same as the GT-5111R model on [pg 37 of the datasheet](https://cdn.sparkfun.com/datasheets/Sensors/Biometric/GT-511C1R_datasheet_V2-2016-10-25.pdf). 
 
-**3D Model**
+*7.) Is there a 3D Model?*
 
-There is a 3D model in SparkFun's GitHub repository located here for the fingerprint scanner => [https://github.com/sparkfun/3D_Models/tree/master/products/11792](https://github.com/sparkfun/3D_Models/tree/master/products/11792)
+There is a 3D model in SparkFun's GitHub repository located here for the fingerprint scanner => [https://github.com/sparkfun/3D_Models/tree/master/products/11792](https://github.com/sparkfun/3D_Models/tree/master/products/11792) .
+
+*8.) My fingerprint scanner is getting warm to the touch.*
+
+This is normal. The fingerprint scanner can get warm to the touch if you are using the basic example code and constantly scanning for a fingerprint. When completing your project, try turning off the fingerprint scanner's LED or write a condition statement to identify a fingerprint only after pressing a button. You can also try to use an input voltage of 3.3V.
