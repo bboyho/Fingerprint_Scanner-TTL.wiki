@@ -1,5 +1,7 @@
 # Serial UART Connection w/ 5V Arduino
 
+Before using the Arduino's example code, make sure that the logic levels match. If you are using a 5V Arduino, you could use a logic level converter or voltage division as listed below.
+
 ### 1.) Dedicated Bi-Directional Logic Level Converter (LLC)
 
 It is recommended to use a dedicated [bi-directional LLC](https://www.sparkfun.com/products/12009) for a reliable connection if you are using a 5V Arduino microcontroller:
