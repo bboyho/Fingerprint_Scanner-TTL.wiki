@@ -1,7 +1,7 @@
 # Troubleshooting
 
 
-### 1. The fingerprint's green LED indicates that it is powered and the connection is correct. However, there fingerprint scanner is not responding to any of the commands.
+### 1.) The fingerprint's green LED indicates that it is powered and the connection is correct. However, there fingerprint scanner is not responding to any of the commands.
 
 Make sure that there are no loose connections. Each of the cable's wire is relatively thin compared to the Arduino's socket. A small bump can break the connection requiring you to restart the Arduino. Make sure that you are also connecting the fingerprint scanner to your device correctly based on the Arduino model that you are using.
 
