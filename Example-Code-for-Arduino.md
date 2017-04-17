@@ -64,7 +64,7 @@ Three features were simplified in each of the examples code to:
     
 ### 1.) Basic Serial Test w/ _FPS_Blink.ino_
 
-The [FPS_Blink.ino](https://github.com/bboyho/Fingerprint_Scanner-TTL/blob/master/FPS_GT511C3/Examples/FPS_Blink/FPS_Blink.ino) sketch is a basic test to see if the Arduino is able to talk with the fingerprint scanner through the serial UART. As a basic sanity check, I recommend testing this code to make sure that your connections are correct and the fingerprint is able to send/receive commands. The code sets up a the Arduino's hardware serial UART for debugging and tells the scanner to send serial debug messages. The code also initializes the connection with the fingerprint scanner.
+The [_FPS_Blink.ino_](https://github.com/bboyho/Fingerprint_Scanner-TTL/blob/master/FPS_GT511C3/Examples/FPS_Blink/FPS_Blink.ino) sketch is a basic test to see if the Arduino is able to talk with the fingerprint scanner through the serial UART. As a basic sanity check, I recommend testing this code to make sure that your connections are correct and the fingerprint is able to send/receive commands. The code sets up a the Arduino's hardware serial UART for debugging and tells the scanner to send serial debug messages. The code also initializes the connection with the fingerprint scanner.
 
 Once the setup is complete, the Arduino will tell the fingerprint scanner to toggle the blue LED. By opening the serial monitor with _9600_ baud, you should see this output:
 
@@ -107,8 +107,11 @@ The scanner will reject a fingerprint if the scanner is not able to recognize yo
 
 Try enrolling a fingerprint by uploading the code and following the serial monitor's output. To enroll more than one fingerprint, just reset the Arduino. 
 
-### Identifying w/ _FPS_IDFinger.no_
+### Identifying w/ _FPS_IDFinger.ino_
 
+The [_FPS_IDFinger.ino_](https://github.com/bboyho/Fingerprint_Scanner-TTL/blob/master/FPS_GT511C3/Examples/FPS_IDFinger/FPS_IDFinger.ino) sketch checks to see if a finger is on the scanner. Once a finger has been placed on the scanner, it checks the fingerprint against any of the fingerprints saved in the local database. You will be notified through the serial monitor whether the fingerprint matches an ID, if the fingerprint is not found, or when it fails to read the fingerprint. After checking and lifting your finger, it will request for another fingerprint to check.
+
+Below is what you would expect when using this example:
 
     Verified ID:0
     Finger not found
@@ -123,8 +126,9 @@ Try enrolling a fingerprint by uploading the code and following the serial monit
     Verified ID:2
     Please press finger
 
-warm to touch... don't turn it on for so loong....
+Looking at the output, "Finger not found" usually means that the the fingerprint does not match any of the template IDs or when the the scanner is not able to clearly read the fingerprint. If the finger has been enrolled, you would need to make sure that you place the fingerprint on the scanner just like when you scanned the finger.
 
+Depending on what model you are using, make sure the number of IDs in the condition statement. By default, the code uses 200 since the GT-511C3 can hold up to 200 fingerprint templates. If you are using the GT-511C1R, you would need to change the number to 20. Try testing the scanner with the code to see if the scanner is able to read the fingerprints that were enrolled. 
 
 ### Software Serial w/ Other Microcontrollers
 
