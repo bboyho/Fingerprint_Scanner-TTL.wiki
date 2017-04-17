@@ -39,4 +39,4 @@ There is a 3D model in SparkFun's GitHub repository located here for the fingerp
 
 ### 8.) My fingerprint scanner is getting warm to the touch.
 
-This is normal. The fingerprint scanner can get warm to the touch if you are using the basic example code and constantly scanning for a fingerprint. When completing your project, try turning off the fingerprint scanner's LED or write a condition statement to identify a fingerprint only after pressing a button. You can also try to use an input voltage of 3.3V.
+This is normal. The fingerprint scanner can get warm to the touch if you are using the basic example code and constantly scanning for a fingerprint. When completing your project, try turning off the fingerprint scanner's blue LED or write a condition statement to identify a fingerprint only after pressing a button. You can also try to use an input voltage of 3.3V.
