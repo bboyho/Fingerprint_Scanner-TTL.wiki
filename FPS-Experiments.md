@@ -6,13 +6,17 @@ Underneath the enclosure, the scanner uses 8 blue LEDs and tiny camera to read a
 
 ### Hand Drawn "Fingerprint"
 
-I was interested in seeing if the fingerprint scanner was able to identify any other items placed on the fingerprint scanner. I tested using a few drawings.
+I was interested in seeing if the fingerprint scanner was able to identify any other items placed on the fingerprint scanner. I tested using a few drawings on a sticky note:
 
 <div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/FingerprintScribbleDrawing.jpg" title="Hand Drawn Fingerprint (i.e. Scribbles) w/ Fiducials"width="50%"></div>
 
+I drew fiducials to align the fingerprint scanner's with the drawing in the image shown below. This ensured that the fingerprint was placed in the same position for each scan.
+
 <div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/FingerprintScribbleScan.jpg" title="Scanning the Hand Drawn Fingerprint"></div>
 
-I was also interested in how it would look like when scanned. Luckily, the _SDK_Demo.exe_ had a feature to get the image and save as a bitmap.
+I first drew a pattern in test#1 and test#2 . Test#1 failed to enroll properly since it was not unique. Test#2 was successful in enrolling and identifying. I continued to test the drawing in test#1 to see when the scanner would accept the drawing. In test#3, I drew a bit more but the fingerprint scanner was unable to recognize the drawing. The drawing in test#4 was enough for the scanner to recognize by adding lines and scribbles similar to the unique patterns of a person's fingerprint. In test#5, I was interested in seeing if the scanner was able to recognize words as a fingerprint. While the fingerprint scanner was able to recognize that there was a "finger" pressed on the scanner, it failed to complete the enrollment process. The words probably did not create enough of a pattern for the scanner to accept. 
+
+I was also interested in how each of the images would look like when it was scanned. Luckily, the _SDK_Demo.exe_ had a feature to get the image and save as a bitmap. The "Get Image" button requires the a valid fingerprint press before it begins scanning. The Get Raw Image immediately scans whatever is on the scanner even if it is not a valid fingerprint pattern. After clicking on the "Save Image To File", a 240x216 sized bitmap image was saved to my computer.
 
 <div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/GetImageFingerDrawing.bmp" title="GetImage_Scribbles"></div>
 
