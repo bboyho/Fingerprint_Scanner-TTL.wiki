@@ -8,7 +8,7 @@ Underneath the enclosure, the scanner uses 8 blue LEDs and tiny camera to read a
 
 I was interested in seeing if the fingerprint scanner was able to identify any other items placed on the fingerprint scanner. I tested using a few drawings.
 
-<div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/FingerprintScribble.jpg" title="Hand Drawn Fingerprint (i.e. Scribbles) w/ Fiducials"width="50%"></div>
+<div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/FingerprintScribbleDrawing.jpg" title="Hand Drawn Fingerprint (i.e. Scribbles) w/ Fiducials"width="50%"></div>
 
 <div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/FingerprintScribbleScan.jpg" title="Scanning the Hand Drawn Fingerprint"></div>
 
