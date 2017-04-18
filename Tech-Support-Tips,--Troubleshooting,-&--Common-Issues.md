@@ -37,6 +37,23 @@ The dimensions do not seem to be listed in the datasheet for the GT-511C3. The s
 
 There is a 3D model in SparkFun's GitHub repository located here for the fingerprint scanner => [https://github.com/sparkfun/3D_Models/tree/master/products/11792](https://github.com/sparkfun/3D_Models/tree/master/products/11792) .
 
-### 8.) My fingerprint scanner is getting warm to the touch.
+### 8.) I soldered to the back of the fingerprint scanner and none of the Arduino examples work.
+
+Those are if you wanted to connect the fingerprint scanner directly to the USB port. The USB data lines are different from a serial UART protocol.. If you are interested in plugging the scanner directly to your computer's COM port, feel free to test it out and experiment. It has been tested to work with the GT-511C1 model](https://www.sparkfun.com/products/retired/11836). Using a multimeter and testing it out here what was found:
+
+To connect the GT-511C1 fingerprint scanner with the demo software and your computer's USB port, you can connect the pins on the back of the board labeled with J1 directly to the USB port of your computer. I used a [micro-B breakout board](https://www.sparkfun.com/products/12035) and a [USB micro-B to A cable](https://www.sparkfun.com/products/10215). Here are the connections that you would need to make:
+
+    Fingerprint Scanner <=> USB Connector
+    Shield (left most pin)  <=> USB Shield (not necessary if you use a USB breakout board)
+    GND                     <=> GND (Standard USB Black Wire)
+    D+                       <=> D+ (Standard USB Green Wire)
+    D-                       <=> D- (Standard USB White Wire)
+    Vcc (square pin)         <=> 5V (Standard USB Red Wire)
+
+By connecting to your computer, it will show up as a USB Mass Storage Device on My Computer ("Gingy Disk" is the name of the Removable Storage Device).
+
+_Note: Certain USB Cables have D- as green and D+ as white. For an example of making your cable assembly, check out the images in the [Google Drive](https://drive.google.com/open?id=0B0jwgLkjMWzDSnVtc2tVMllYS1E). The images provided shows the non-standard colors wired up for the data lines with a USB connector. If the fingerprint scanner is not recognized by your computer in the device manager or there is a warning message, try reversing the data pins on the fingerprint scanner and it should enumerate properly._
+
+### 9.) My fingerprint scanner is getting warm to the touch.
 
 This is normal. The fingerprint scanner can get warm to the touch if you are using the basic example code and constantly scanning for a fingerprint. When completing your project, try turning off the fingerprint scanner's blue LED or write a condition statement to identify a fingerprint only after pressing a button. You can also try to use an input voltage of 3.3V.
