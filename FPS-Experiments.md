@@ -55,8 +55,9 @@ I was also interested in how each of the images would look like when it was scan
 
 ### More Failed Attempts
 
-a SparkFun board, and the palm of my hand.
+a SparkFun board, and 
 
-<div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/GetImageSparkFun.bmp" title="SparkFun EL Sequencer Silskcreen"></div>
+<div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/GetRawImageSparkFun.bmp" title="SparkFun EL Sequencer Silskcreen"></div>
 
+the palm of my hand.
 palm... lower probability recognize
