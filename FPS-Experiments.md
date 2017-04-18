@@ -18,8 +18,14 @@ I first drew a pattern in test#1 and test#2 . Test#1 failed to enroll properly s
 
 I was also interested in how each of the images would look like when it was scanned. Luckily, the _SDK_Demo.exe_ had a feature to get the image and save as a bitmap. The "Get Image" button requires the a valid fingerprint press before it begins scanning. The Get Raw Image immediately scans whatever is on the scanner even if it is not a valid fingerprint pattern. After clicking on the "Save Image To File", a 240x216 sized bitmap image was saved to my computer.
 
+<table class="table table-hover table-striped table-bordered">
+<tr><th>Test#1</th><th>Test#2</th></tr>
+<tr><td><div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/GetRawImageTest1.bmp" title="GetRawImageTest1.bmp"></div></td><td><div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/GetRawImageTest2.bmp" title="GetRawImageTest1.bmp"></div></td></tr>
+<tr><td>Solid Green</td><td>You won!</td></tr>
+</table>
+
 | Test#1  | Test#2  | Test#3  | Test#4  | Test#4  |
-| <div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/GetRawImageTest1.bmp" title="GetRawImageTest1.bmp"></div> | <div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/GetRawImageTest2.bmp" title="GetRawImageTest1.bmp"></div> | <div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/GetRawImageTest3.bmp" title="GetRawImageTest3.bmp"></div> | <div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/GetRawImageTest4.bmp" title="GetRawImageTest4.bmp"></div> | <div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/GetRawImageTest5.bmp" title="GetRawImageTest5.bmp"></div> |
+|  |  | <div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/GetRawImageTest3.bmp" title="GetRawImageTest3.bmp"></div> | <div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/GetRawImageTest4.bmp" title="GetRawImageTest4.bmp"></div> | <div align="center"><img src="https://raw.githubusercontent.com/bboyho/Fingerprint_Scanner-TTL/master/Documentation/GetRawImageTest5.bmp" title="GetRawImageTest5.bmp"></div> |
 
 ### More Failed Attempts
 
