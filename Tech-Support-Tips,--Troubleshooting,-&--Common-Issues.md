@@ -39,7 +39,7 @@ There is a 3D model in SparkFun's GitHub repository located here for the fingerp
 
 ### 8.) I soldered to the back of the fingerprint scanner and none of the Arduino examples work.
 
-Those are if you wanted to connect the fingerprint scanner directly to the USB port. The USB data lines are different from a serial UART protocol.. If you are interested in plugging the scanner directly to your computer's COM port, feel free to test it out and experiment. It has been tested to work with the GT-511C1 model](https://www.sparkfun.com/products/retired/11836). Using a multimeter and testing it out here what was found:
+Those pins are broken out if you wanted to connect the fingerprint scanner directly to the USB port. The USB data lines are different from a serial UART protocol.. If you are interested in plugging the scanner directly to your computer's COM port, feel free to test it out and experiment. It has been tested to work with the GT-511C1 model](https://www.sparkfun.com/products/retired/11836). Using a multimeter and testing it out here what was found:
 
 To connect the GT-511C1 fingerprint scanner with the demo software and your computer's USB port, you can connect the pins on the back of the board labeled with J1 directly to the USB port of your computer. I used a [micro-B breakout board](https://www.sparkfun.com/products/12035) and a [USB micro-B to A cable](https://www.sparkfun.com/products/10215). Here are the connections that you would need to make:
 
